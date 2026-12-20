@@ -1,7 +1,350 @@
 {
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-20",
  "aviso": "Contenido generado automáticamente por IA a partir de vídeos públicos y datos de mercado. No es recomendación de inversión.",
  "tesis": [
+  {
+   "sector": "finanzas",
+   "estado": "actualizada",
+   "fecha_creacion": "2026-10-18",
+   "fecha_actualizacion": "2026-12-20",
+   "historial": [
+    {
+     "fecha": "2026-10-18",
+     "cambio": "Creada a partir del estudio sectorial de bancos de inversión y brókers."
+    },
+    {
+     "fecha": "2026-11-15",
+     "cambio": "Refresco semanal: precio 179,79 → 190,65 $ (FMP, 13-nov); PER ~15,7x, por encima del rango de 160–170 $. La Fed mantuvo tipos el 28-oct (3,75–4,00%) y el mercado descuenta una subida en diciembre. Sin noticias propias. Veredicto Interesante y convicción 4 sin cambios."
+    },
+    {
+     "fecha": "2026-11-23",
+     "cambio": "Refresco: precio 190,65 → 165,67 $ (FMP, 20-nov); más de -13% en la semana del 16 al 20-nov (peor semana de los bancos desde abril de 2025). Ya dentro del rango de interés (160–170 $), PER ~13,7x. Causa macro: salida de la IA, incidente de ciberseguridad en proveedores y subida de tipos de la Fed casi segura el 9-dic (96,9%). Veredicto Interesante y convicción 4 sin cambios."
+    },
+    {
+     "fecha": "2026-12-20",
+     "cambio": "Refresco: precio 165,67 → 168,19 $ (FMP, 18-dic), PER ~13,9x, dentro del rango de 160–170 $. Sector (Reuters vía Kitco, 17-dic): JPMorgan, Bank of America, Morgan Stanley y Goldman ya caen un 20% o más desde máximos; los ETF bancarios KBE y KRE encadenaron 12 sesiones a la baja hasta el 15-dic, la peor racha desde su creación. Causas: menos entusiasmo por el capex de IA, curva de tipos 2-10 años en su punto más plano en dos años, M&A global −41% en el 3T frente al 2T, Bank of America prevé comisiones de banca de inversión ~10% menores en el 4T y Jefferies rebaja los financieros de EE. UU. a neutral; el consenso (LSEG) espera que el beneficio financiero del S&P 500 crezca un 7,5% en 2027 frente al 17,7% de 2026. Veredicto Interesante y convicción 4 sin cambios."
+    }
+   ],
+   "id": "ms",
+   "ticker": "MS",
+   "empresa": "Morgan Stanley",
+   "veredicto": "Interesante",
+   "conviccion": 4,
+   "resumen": "El banco de inversión con el negocio más estable: la gestión de patrimonios ya pesa casi la mitad de los ingresos y captó un récord de 232.000 M$ de dinero nuevo en el 3T, con una rentabilidad sobre capital tangible del 22,6%. Según Reuters (17-dic) ya cae un 20% o más desde máximos, dentro de un mercado bajista bancario por la curva plana, el frenazo del M&A y el desencanto con la IA. A 168,19 $ (18-dic, FMP) cotiza a ~13,9 veces el beneficio anualizado del 3T, dentro del rango de 160–170 $. Convicción 4/5: precio de interés y negocio de patrimonios que amortigua; el riesgo es que el 4T muestre menos trading y operaciones.",
+   "negocio": "Tres negocios: gestión de patrimonios (9.100 M$ de ingresos en el 3T, margen del 30,4%), banca institucional (asesoramiento, emisiones, trading; 10.000 M$) y gestión de activos (1.500 M$). Los activos de clientes suman 10,5 billones de dólares.",
+   "pros": [
+    "Resultados del 3T 2026 por encima del consenso: ingresos de 20.340 M$ y BPA de 3,03 $; ROTCE del 22,6%, quinto trimestre seguido por encima del 20%.",
+    "Gestión de patrimonios récord: 232.000 M$ de captación neta en el trimestre y ~500.000 M$ en el año; ingresos recurrentes que suavizan los ciclos.",
+    "Capital holgado: CET1 del 14,9% con ~300 pb de exceso; recompras de 1.500 M$ en el trimestre."
+   ],
+   "contras": [
+    "La renta variable (+41%) vive un pico difícil de repetir; la banca de inversión solo creció un 2%.",
+    "El margen de intereses de patrimonios baja ligeramente y los analistas están recortando objetivos (consenso de 224,75 $ a 215,67 $ en un mes).",
+    "Alta beta a los mercados: cayó más de un 13% en una semana (16–20 nov) con la venta de la IA, más que JPMorgan, porque una parte importante del beneficio depende del trading y la banca de inversión."
+   ],
+   "competencia": {
+    "posicion": "Líder mundial en gestión de patrimonios por asesor, por delante de Goldman en estabilidad de ingresos. En banca de inversión compite con Goldman y JPMorgan.",
+    "rivales": [
+     {
+      "nombre": "Goldman Sachs",
+      "ticker": "GS",
+      "comentario": "Más dependiente del trading y la banca de inversión."
+     },
+     {
+      "nombre": "JPMorgan",
+      "ticker": "JPM",
+      "comentario": "Más diversificado, con banca comercial y de consumo."
+     },
+     {
+      "nombre": "Charles Schwab",
+      "ticker": "SCHW",
+      "comentario": "Rival en patrimonios de clientes autónomos; más barato pero con más riesgo de margen."
+     }
+    ]
+   },
+   "catalizadores": [
+    {
+     "evento": "Decisión de la Fed (ocurrido): mantiene los tipos en 3,75–4,00% con dos votos a favor de subir",
+     "fecha": "2026-10-28 (ocurrido)",
+     "impacto": "incierto"
+    },
+    {
+     "evento": "Reunión de la Fed (ocurrido): sube 25 pb hasta 4,00–4,25% por unanimidad (12-0) y la mediana prevé dos subidas más en 2027 (hasta ~4,6%)",
+     "fecha": "2026-12-09 (ocurrido)",
+     "impacto": "negativo"
+    },
+    {
+     "evento": "Resultados del 4T 2026",
+     "fecha": "mediados de enero 2027",
+     "impacto": "incierto"
+    }
+   ],
+   "riesgos": [
+    "Corrección de mercado: reduce comisiones sobre activos y trading a la vez.",
+    "Normalización del trading de renta variable tras un trimestre récord.",
+    "Mayor supervisión y presión regulatoria tras la victoria demócrata en ambas cámaras del Congreso (3-nov).",
+    "Mercado bajista en bancos (dic-2026): ≥20% de caída desde máximos en los grandes, curva plana y desaceleración de operaciones corporativas; el consenso recorta el crecimiento del beneficio financiero 2027 al 7,5% (LSEG vía Reuters)."
+   ],
+   "valoracion": {
+    "precio": 168.19,
+    "moneda": "USD",
+    "fecha_precio": "2026-12-18",
+    "per": 13.9,
+    "ev_ebit": null,
+    "fcf_yield_pct": null,
+    "crecimiento_ventas_pct": null,
+    "margen_operativo_pct": null,
+    "deuda_neta_ebitda": null,
+    "rango_interes": {
+     "bajo": 160,
+     "alto": 170
+    },
+    "comentario": "PER sobre el BPA del 3T anualizado (3,03 × 4 = 12,12 $). Rango de interés = 13–14 veces ese beneficio (160–170 $): el precio de 168,19 $ (FMP, 18-dic) está dentro, en la parte alta. Mínimo anual 152,8 $. Consenso 215,67 $ (Mantener, 27 analistas, dato de octubre). Con el M&A frenándose y Bank of America previendo comisiones de banca de inversión ~10% menores en el 4T, el BPA anualizado del 3T probablemente sobrestima el beneficio normal."
+   },
+   "vs_divulgadores": "No procede de un divulgador: tesis elaborada a partir del estudio sectorial de bancos de inversión, brókers y neobancos que pidió Alejandro (octubre 2026). ",
+   "que_cambiaria_mi_opinion": "La bajaría si la captación neta de patrimonios cae por debajo de 100.000 M$ por trimestre o si el ROTCE baja del 18%. La subiría a la zona de 160–170 $ sin deterioro del negocio.",
+   "relacion_cartera": "No tienes ningún financiero: diversificaría de verdad una cartera que depende sobre todo del gasto en IA (META, GOOGL, AMZN, MSFT, ASML, AVGO, MRVL). Es la candidata más defensiva del sector.",
+   "fuentes": [
+    {
+     "canal": "Estudio sectorial (Claude)",
+     "titulo": "Bancos de inversión y brókers · octubre 2026",
+     "url": "https://claude.ai/code/artifact/e1fe2e5e-072b-4c3a-9bb4-72e41100f39b",
+     "fecha": "2026-10-18",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "Investing.com",
+     "titulo": "Morgan Stanley Q3 2026 earnings call transcript",
+     "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-morgan-stanley-beats-q3-2026-estimates-shares-fall-93CH-4949662",
+     "fecha": "2026-10-14",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "MarketBeat",
+     "titulo": "Morgan Stanley price target consensus",
+     "url": "https://www.marketbeat.com/stocks/NYSE/MS/price-target/",
+     "fecha": "2026-10-15",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "StockAnalysis",
+     "titulo": "Fed holds rates steady at 3.75% to 4.00% in a 10-2 vote",
+     "url": "https://stockanalysis.com/news/fed-holds-rates-steady-oct-2026/",
+     "fecha": "2026-10-28",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "CEO Economy (Bloomberg)",
+     "titulo": "US bank stocks have their worst week since April 2025 as Goldman and Morgan Stanley drop more than 13%",
+     "url": "https://ceoeconomy.com/article/bank-stocks-worst-week-since-april-2025",
+     "fecha": "2026-11-20",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "Briefs",
+     "titulo": "Big U.S. Bank Stocks Slide After Cyberattack Fears and AI Trade Reversal",
+     "url": "https://www.briefs.co/news/big-u-s-bank-stocks-slide-after-cyberattack-fears-and-ai-tra/",
+     "fecha": "2026-11-20",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "BigGo Finance",
+     "titulo": "Fed December Rate Hike Odds Jump to 97% as Waller Floats Half-Point Move",
+     "url": "https://finance.biggo.com/news/78ad00f8-6255-4ebc-9b35-179f5a35e276",
+     "fecha": "2026-11-20",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "StockAnalysis",
+     "titulo": "Fed raises rates by 0.25% to 4–4.25%, projects two more hikes in 2027",
+     "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/",
+     "fecha": "2026-12-09",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "Kitco (Reuters)",
+     "titulo": "US bank stocks endure worst rout in decades as pitfalls multiply",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-12-17/us-bank-stocks-endure-worst-rout-decades-pitfalls-multiply",
+     "fecha": "2026-12-17",
+     "postura_autor": "neutral"
+    }
+   ]
+  },
+  {
+   "sector": "finanzas",
+   "estado": "actualizada",
+   "fecha_creacion": "2026-10-18",
+   "fecha_actualizacion": "2026-12-20",
+   "historial": [
+    {
+     "fecha": "2026-10-18",
+     "cambio": "Creada a partir del estudio sectorial de bancos de inversión y brókers."
+    },
+    {
+     "fecha": "2026-11-15",
+     "cambio": "Refresco semanal: precio 334,37 → 346,19 $ (FMP, 13-nov); PER ~14,3x sobre 2026e. Fed sin cambios el 28-oct y riesgo regulatorio algo mayor tras las elecciones (tope a los tipos de tarjetas). Veredicto Interesante y convicción 4 sin cambios."
+    },
+    {
+     "fecha": "2026-11-23",
+     "cambio": "Refresco: precio 346,19 → 310,53 $ (FMP, 20-nov); ya dentro del rango de interés (300–315 $), PER ~12,9x sobre 2026e. Semana del 16 al 20-nov: índice KBW -9,5% por la salida de la IA, incidente de ciberseguridad en proveedores comunicado por JPMorgan el 19-nov y subida de tipos casi segura el 9-dic. Veredicto Interesante y convicción 4 sin cambios."
+    },
+    {
+     "fecha": "2026-12-20",
+     "cambio": "Refresco: precio 310,53 → 304,23 $ (FMP, 18-dic), PER ~12,6x, dentro del rango de 300–315 $. Sector (Reuters vía Kitco, 17-dic): JPMorgan, Bank of America, Morgan Stanley y Goldman ya caen un 20% o más desde máximos; los ETF bancarios KBE y KRE encadenaron 12 sesiones a la baja hasta el 15-dic, la peor racha desde su creación. Causas: menos entusiasmo por el capex de IA, curva de tipos 2-10 años en su punto más plano en dos años, M&A global −41% en el 3T frente al 2T, Bank of America prevé comisiones de banca de inversión ~10% menores en el 4T y Jefferies rebaja los financieros de EE. UU. a neutral; el consenso (LSEG) espera que el beneficio financiero del S&P 500 crezca un 7,5% en 2027 frente al 17,7% de 2026. Veredicto Interesante y convicción 4 sin cambios."
+    }
+   ],
+   "id": "jpm",
+   "ticker": "JPM",
+   "empresa": "JPMorgan Chase",
+   "veredicto": "Interesante",
+   "conviccion": 4,
+   "resumen": "El banco más grande y diversificado de EE. UU. y líder mundial en comisiones de banca de inversión, con beneficio récord de 15.300 M$ en el 3T y ROTCE del 20%. El sector ha entrado en mercado bajista (los grandes bancos caen ≥20% desde máximos, según Reuters) por la curva de tipos plana, el frenazo del M&A y el desencanto con la IA. A 304,23 $ (18-dic, FMP) cotiza a ~12,6 veces el beneficio de 2026, en la parte baja del rango de interés. Convicción 4/5: sigue siendo la forma más defensiva de entrar en el sector, pero 2027 crecerá menos (consenso del sector: +7,5%).",
+   "negocio": "Banca de consumo (21.200 M$ de ingresos en el 3T), banca corporativa y de inversión (22.700 M$) y gestión de patrimonios (6.900 M$). Ingresos totales de unos 50.900 M$ trimestrales.",
+   "pros": [
+    "Diversificación única: si se frena la banca de inversión, el margen de intereses y el consumo sostienen el beneficio.",
+    "Banca de inversión +14% y renta variable +49% en el 3T; captación de 51.000 M$ en gestión de activos.",
+    "Unos 30.000 M$ de capital sobrante según Dimon; previsión de margen de intereses sin mercados de ~107.000 M$ en 2027."
+   ],
+   "contras": [
+    "Gastos +12% interanual y provisiones de 2.700 M$: la morosidad sube.",
+    "Ha reducido mucho las recompras para priorizar crecimiento; BPA por debajo del consenso en el 3T.",
+    "Incidente de ciberseguridad en proveedores (19-nov): acceso a datos de marketing con posibles nombres y correos de clientes; JPMorgan dice que sus sistemas no se vieron afectados, pero añade riesgo reputacional y regulatorio."
+   ],
+   "competencia": {
+    "posicion": "Referencia del sector por escala y rentabilidad sostenida (objetivo del 17% de ROTCE a lo largo del ciclo, hoy en el 20%).",
+    "rivales": [
+     {
+      "nombre": "Bank of America",
+      "ticker": "BAC",
+      "comentario": "Más sensible a tipos; falló previsiones este trimestre."
+     },
+     {
+      "nombre": "Morgan Stanley",
+      "ticker": "MS",
+      "comentario": "Más rentable sobre capital, menos diversificado."
+     },
+     {
+      "nombre": "Goldman Sachs",
+      "ticker": "GS",
+      "comentario": "Más puro en banca de inversión y trading."
+     }
+    ]
+   },
+   "catalizadores": [
+    {
+     "evento": "Decisión de la Fed (ocurrido): mantiene los tipos en 3,75–4,00% con dos votos a favor de subir",
+     "fecha": "2026-10-28 (ocurrido)",
+     "impacto": "incierto"
+    },
+    {
+     "evento": "Reunión de la Fed (ocurrido): sube 25 pb hasta 4,00–4,25% por unanimidad (12-0) y la mediana prevé dos subidas más en 2027 (hasta ~4,6%)",
+     "fecha": "2026-12-09 (ocurrido)",
+     "impacto": "negativo"
+    },
+    {
+     "evento": "Resultados del 4T 2026 y guía de 2027",
+     "fecha": "mediados de enero 2027",
+     "impacto": "incierto"
+    }
+   ],
+   "riesgos": [
+    "Aumento de la morosidad en tarjetas (previsión de ~3,2% de fallidos en 2027).",
+    "Sucesión de Jamie Dimon a medio plazo.",
+    "Congreso demócrata desde 2027: más supervisión y riesgo de reabrir el límite al tipo de interés de las tarjetas, del que también hablan los republicanos populistas (American Banker).",
+    "Mercado bajista en bancos (dic-2026): ≥20% de caída desde máximos en los grandes, curva plana y desaceleración de operaciones corporativas; el consenso recorta el crecimiento del beneficio financiero 2027 al 7,5% (LSEG vía Reuters)."
+   ],
+   "valoracion": {
+    "precio": 304.23,
+    "moneda": "USD",
+    "fecha_precio": "2026-12-18",
+    "per": 12.6,
+    "ev_ebit": null,
+    "fcf_yield_pct": null,
+    "crecimiento_ventas_pct": null,
+    "margen_operativo_pct": null,
+    "deuda_neta_ebitda": null,
+    "rango_interes": {
+     "bajo": 300,
+     "alto": 315
+    },
+    "comentario": "PER sobre el BPA estimado de 2026 (24,13 $). Rango de interés = 12,5–13 veces ese beneficio (300–315 $): el precio de 304,23 $ (FMP, 18-dic) está dentro, cerca del suelo. Rango anual 279,1–366,5 $. Consenso 363–372 $ según la fuente (octubre)."
+   },
+   "vs_divulgadores": "No procede de un divulgador: tesis elaborada a partir del estudio sectorial de bancos de inversión, brókers y neobancos que pidió Alejandro (octubre 2026). ",
+   "que_cambiaria_mi_opinion": "La bajaría si las provisiones de crédito superan los 3.500 M$ trimestrales o el ROTCE cae del 17%. Entraría con más convicción en 300–315 $.",
+   "relacion_cartera": "No tienes ningún financiero: diversificaría de verdad una cartera que depende sobre todo del gasto en IA (META, GOOGL, AMZN, MSFT, ASML, AVGO, MRVL). Aporta además exposición al consumo y a la banca comercial estadounidense.",
+   "fuentes": [
+    {
+     "canal": "Estudio sectorial (Claude)",
+     "titulo": "Bancos de inversión y brókers · octubre 2026",
+     "url": "https://claude.ai/code/artifact/e1fe2e5e-072b-4c3a-9bb4-72e41100f39b",
+     "fecha": "2026-10-18",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "Investing.com",
+     "titulo": "JPMorgan Q3 2026 earnings call transcript",
+     "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-jpmorgan-chase-misses-q3-2026-forecasts-as-profits-stay-strong-93CH-4946956",
+     "fecha": "2026-10-13",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "Beinsure",
+     "titulo": "JPMorgan Chase stock forecast after earnings miss",
+     "url": "https://beinsure.com/news/jpmorgan-chase-stock-forecast-earnings-miss/",
+     "fecha": "2026-10-13",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "StockAnalysis",
+     "titulo": "Fed holds rates steady at 3.75% to 4.00% in a 10-2 vote",
+     "url": "https://stockanalysis.com/news/fed-holds-rates-steady-oct-2026/",
+     "fecha": "2026-10-28",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "American Banker",
+     "titulo": "What last night's Democratic sweep means for banks",
+     "url": "https://www.americanbanker.com/news/what-last-nights-democratic-sweep-means-for-banks",
+     "fecha": "2026-11",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "CEO Economy (Bloomberg)",
+     "titulo": "US bank stocks have their worst week since April 2025 as Goldman and Morgan Stanley drop more than 13%",
+     "url": "https://ceoeconomy.com/article/bank-stocks-worst-week-since-april-2025",
+     "fecha": "2026-11-20",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "Briefs",
+     "titulo": "Big U.S. Bank Stocks Slide After Cyberattack Fears and AI Trade Reversal",
+     "url": "https://www.briefs.co/news/big-u-s-bank-stocks-slide-after-cyberattack-fears-and-ai-tra/",
+     "fecha": "2026-11-20",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "BigGo Finance",
+     "titulo": "Fed December Rate Hike Odds Jump to 97% as Waller Floats Half-Point Move",
+     "url": "https://finance.biggo.com/news/78ad00f8-6255-4ebc-9b35-179f5a35e276",
+     "fecha": "2026-11-20",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "StockAnalysis",
+     "titulo": "Fed raises rates by 0.25% to 4–4.25%, projects two more hikes in 2027",
+     "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/",
+     "fecha": "2026-12-09",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "Kitco (Reuters)",
+     "titulo": "US bank stocks endure worst rout in decades as pitfalls multiply",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-12-17/us-bank-stocks-endure-worst-rout-decades-pitfalls-multiply",
+     "fecha": "2026-12-17",
+     "postura_autor": "neutral"
+    }
+   ]
+  },
   {
    "id": "mu",
    "ticker": "MU",
@@ -11,15 +354,16 @@
    "veredicto": "Vigilar",
    "conviccion": 3,
    "fecha_creacion": "2026-10-15",
-   "fecha_actualizacion": "2026-12-14",
-   "resumen": "El mayor fabricante estadounidense de memoria llega a sus resultados del 17-dic (guía de 61.500 M$) con dos mensajes de la dirección a favor: en la conferencia de UBS (1-dic) dijo que los acuerdos a largo plazo ya pasan de 2031 y que su precio mínimo deja márgenes por encima de los máximos de ciclos anteriores, y amplió la recompra a 35.160 M$. La acción ha rebotado de 594,5 a 756,75 $ (11-dic, FMP), pero el mercado sigue dividido: Goldman la sube y Bernstein la baja por precios de memoria más blandos. A ~10 veces el beneficio del año fiscal 2026, el múltiplo sigue siendo de cima de ciclo. Convicción 3/5: el 17-dic dirá si los precios de contrato aguantan; hasta entonces, Vigilar.",
+   "fecha_actualizacion": "2026-12-20",
+   "resumen": "El mayor fabricante estadounidense de memoria presentó el 17-dic otro trimestre récord (ingresos de 63.610 M$, +366%; BPA ajustado de 39,93 $ frente a 38,44 $ esperado; margen bruto ajustado del 87%), pero la guía del 2T (68.000 M$) solo iguala al consenso y el CEO reconoció que los controles de exportación, la financiación de centros de datos y el consumo débil han afectado a la previsión de demanda. La acción cayó un 6,2% el 18-dic hasta 806,37 $ (FMP), ~4,8 veces el beneficio anualizado. Un múltiplo tan bajo con márgenes récord es la señal típica de cima de ciclo. Convicción 3/5: Vigilar hasta ver si los precios de contrato de 2027 aguantan.",
    "negocio": "Fabrica memoria DRAM (73% de los ingresos del último trimestre), incluida la memoria de alto ancho de banda (HBM) que necesitan los chips de IA, y almacenamiento NAND. Vende a centros de datos, móviles, PCs, coches e industria. Es uno de los tres grandes de la DRAM junto a SK Hynix y Samsung, y el único estadounidense.",
    "pros": [
     "Resultados extraordinarios: ingresos del 4T fiscal 2026 de 54.230 M$ (+379%), margen bruto non-GAAP del 87% y beneficio neto de 37.700 M$ en un solo trimestre. Guía del 1T fiscal 2027 de 61.500 M$, por encima del consenso (57.000 M$).",
     "Visibilidad inusual en memoria: 26 acuerdos estratégicos con clientes que suponen más del 35% de los ingresos hasta 2030, con bandas de precio con suelo, 150.000 M$ de obligaciones pendientes a precios mínimos y 32.000 M$ en compromisos de clientes, en su mayoría depósitos en efectivo.",
     "Más del 75% de la producción del año fiscal 2027 ya está comprometida, y la dirección espera que la oferta siga ajustada hasta 2028.",
     "Valoración baja respecto a sus beneficios actuales: ~12x el beneficio de los últimos doce meses (84.970 M$) y ~7x el último trimestre anualizado.",
-    "La dirección afirma (UBS, 1-dic) que el precio mínimo de sus acuerdos a largo plazo deja márgenes por encima de los máximos de ciclos anteriores, y algunos acuerdos pasan de 2031."
+    "La dirección afirma (UBS, 1-dic) que el precio mínimo de sus acuerdos a largo plazo deja márgenes por encima de los máximos de ciclos anteriores, y algunos acuerdos pasan de 2031.",
+    "1T fiscal 2027 récord (17-dic): ingresos de 63.610 M$, beneficio neto GAAP de 47.210 M$, flujo de caja libre ajustado de 36.520 M$ y caja de 119.150 M$ frente a ~4.740 M$ de deuda; la HBM de 2027 está vendida con precios y volúmenes cerrados."
    ],
    "contras": [
     "Un margen bruto del 87% es un máximo histórico para la memoria, un producto que históricamente ha sido cíclico. El mercado paga poco precisamente porque descuenta que estos beneficios no se repetirán.",
@@ -28,7 +372,8 @@
     "La propia Micron invierte a un ritmo récord (27.370 M$ en el año fiscal 2026 y ~11.500 M$ solo en el próximo trimestre), con gran parte de la capacidad nueva entrando entre 2028 y 2030. Así es como suelen terminar los ciclos de memoria.",
     "La memoria ya no es una apuesta escondida: la empresa vale más de 1 billón de dólares tras subir desde 192 $ a 1.255 $ en un año.",
     "Primera señal de fin de ciclo: TrendForce prevé (19-nov) que los precios de contrato de NAND empiecen a caer en el 1T 2027; la acción cayó un 13,9% el 20-nov junto con WDC, SanDisk y Seagate.",
-    "Bernstein rebaja la acción (6-dic) por demanda más débil y precios de memoria más blandos; Solidigm (filial de SK Hynix) cancela dos fábricas de NAND en Nueva York por permisos y demanda."
+    "Bernstein rebaja la acción (6-dic) por demanda más débil y precios de memoria más blandos; Solidigm (filial de SK Hynix) cancela dos fábricas de NAND en Nueva York por permisos y demanda.",
+    "En los resultados del 17-dic el CEO admitió que los controles de exportación, la financiación de centros de datos y la debilidad del consumo 'han afectado' a la previsión de demanda (StockAnalysis), y la guía del 2T solo iguala al consenso: el mercado vendió (−6,2% el 18-dic)."
    ],
    "competencia": {
     "posicion": "Es el tercer fabricante de DRAM del mundo y el único estadounidense, una ventaja si EE. UU. restringe la memoria china. En HBM compite con SK Hynix, líder del segmento, y con Samsung. Según el análisis citado, su política de limitar las subidas de precio en los contratos (elogiada por Elon Musk) le da fidelidad de clientes a cambio de no capturar todo el precio de mercado.",
@@ -77,8 +422,8 @@
      "impacto": "negativo"
     },
     {
-     "evento": "Resultados del 1T fiscal 2027 (guía: ingresos 61.500 ± 1.500 M$ y BPA ajustado 38,15 ± 1 $)",
-     "fecha": "2026-12-17",
+     "evento": "Resultados del 1T fiscal 2027 (ocurrido): ingresos de 63.610 M$ (+366%) y BPA ajustado de 39,93 $, por encima de la guía; guía 2T de 68.000 ± 1.500 M$ y BPA ajustado de 43,50 ± 1 $, en línea con el consenso (67.380 M$). La acción cayó un 6,2% el 18-dic",
+     "fecha": "2026-12-17 (ocurrido)",
      "impacto": "incierto"
     },
     {
@@ -95,6 +440,11 @@
      "evento": "Posibles restricciones de EE. UU. a la memoria china",
      "fecha": "sin fecha",
      "impacto": "positivo"
+    },
+    {
+     "evento": "Resultados del 2T fiscal 2027: comprobar si se cumple la guía de 68.000 M$ y si el aviso de demanda (controles de exportación, financiación de centros de datos, consumo débil) se traduce en cifras",
+     "fecha": "finales de marzo 2027",
+     "impacto": "incierto"
     }
    ],
    "riesgos": [
@@ -105,20 +455,20 @@
     "Más capacidad de DRAM en 2027: Lam Research (21-oct) prevé que DRAM lidere el crecimiento de la inversión mundial en equipos, lo que a medio plazo aumenta la oferta y presiona precios y márgenes."
    ],
    "valoracion": {
-    "precio": 756.75,
+    "precio": 806.37,
     "moneda": "USD",
-    "fecha_precio": "2026-12-11",
-    "per": 10.1,
+    "fecha_precio": "2026-12-18",
+    "per": 4.8,
     "ev_ebit": null,
-    "fcf_yield_pct": null,
-    "crecimiento_ventas_pct": 379.0,
-    "margen_operativo_pct": null,
+    "fcf_yield_pct": 16.0,
+    "crecimiento_ventas_pct": 366.0,
+    "margen_operativo_pct": 82.9,
     "deuda_neta_ebitda": null,
     "rango_interes": {
      "bajo": null,
      "alto": null
     },
-    "comentario": "PER calculado con la capitalización de FMP (~858.860 M$, 11-dic) sobre el beneficio neto GAAP del año fiscal 2026 (84.970 M$). El director financiero dijo en UBS que cotizaba a menos de 4 veces el beneficio de consenso (Stocktwits, 1-dic). La recompra ampliada (35.160 M$) equivale a ~4% de la capitalización. Los 26 primeros acuerdos a largo plazo llevan 32.000 M$ en depósitos y compromisos financieros. Sigo sin fijar rango de interés: el 'precio mínimo' es una afirmación de la dirección sin cifras públicas, y en memoria el múltiplo bajo suele anticipar beneficios menores. El mercado de opciones descuenta un movimiento de ~7% tras resultados (Schaeffer's)."
+    "comentario": "Precio 806,37 $ y capitalización ~911.700 M$ (FMP, 18-dic). PER ~4,8x sobre el beneficio neto GAAP del 1T fiscal 2027 anualizado (47.210 × 4 ≈ 188.800 M$); FCF yield ~16% sobre el FCF ajustado anualizado (36.520 × 4). Margen operativo GAAP del 1T: 82,9% (52.760/63.610). Caja neta ~114.400 M$. En el trimestre no recompró acciones (solo 1.400 M$ de retenciones a empleados); el consejo amplió la autorización en 36.000 M$. Sigo sin fijar rango de interés: anualizar un trimestre con margen bruto del 87% supone que el precio de la memoria no vuelve a la media del ciclo, y eso es precisamente lo que está en duda."
    },
    "vs_divulgadores": "Coincido con Dan en que los acuerdos plurianuales con precio mínimo, los depósitos de clientes y la demanda de HBM hacen este ciclo distinto de los anteriores, y en que el miedo a CXMT a corto plazo parece exagerado. Las cifras que da (26 acuerdos, 150.000 M$ de pedidos, 32.000 M$ comprometidos, >75% de 2027 vendido) cuadran con las fuentes. Discrepo en dos puntos. 1) 'PER de 10 creciendo 5 veces más que Nvidia' compara un negocio con márgenes en máximos históricos con otros más estables: un PER bajo con márgenes del 87% no garantiza nada si los márgenes vuelven a la mitad. 2) Da por hecho que EE. UU. prohibirá la memoria china, pero es una suposición suya, no una medida anunciada. Tampoco menciona las demandas de Netlist ni el capex récord de la propia Micron. Él mismo no tiene Micron: prefiere el ETF DRAM de Roundhill, que reparte el riesgo entre varios fabricantes, una opción más prudente. Actualización 14-dic: la tesis alcista de Dan apoya la idea de 'superciclo'; los acuerdos con precio mínimo la refuerzan, pero no se publican ni las cifras ni qué parte de los ingresos cubren, así que no puedo comprobar el criterio del 35% de ingresos con contrato que fijé.",
    "que_cambiaria_mi_opinion": "Subiría la convicción si: los acuerdos con precio mínimo se amplían más allá del 35% de los ingresos, el margen bruto se mantiene por encima del 70% en los resultados de 2027 pese a CXMT, o EE. UU. restringe la memoria china en centros de datos. La bajaría si: los precios de contrato de DRAM o HBM empiezan a caer, los clientes recortan pedidos o la Comisión de Comercio Internacional falla a favor de Netlist.",
@@ -228,6 +578,20 @@
      "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/",
      "fecha": "2026-12-09",
      "postura_autor": "neutral"
+    },
+    {
+     "canal": "Micron (nota de prensa)",
+     "titulo": "Micron Technology, Inc. Reports Record Results for the First Quarter of Fiscal 2027",
+     "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/",
+     "fecha": "2026-12-17",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "StockAnalysis",
+     "titulo": "Micron revenue grows 366% to $63.6B and guides to $68B, shares fall after hours",
+     "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/",
+     "fecha": "2026-12-17",
+     "postura_autor": "neutral"
     }
    ],
    "historial": [
@@ -250,6 +614,10 @@
     {
      "fecha": "2026-12-14",
      "cambio": "Refresco: precio 594,51 → 756,75 $ (FMP, 11-dic). En UBS (1-dic) la dirección anuncia acuerdos a largo plazo más allá de 2031 con un precio mínimo de margen superior a máximos anteriores; recompra ampliada a 35.160 M$ (9-dic). Goldman sube (3-dic) y Bernstein baja (6-dic). PER ~10,1x sobre el año fiscal 2026. Resultados el 17-dic. Veredicto Vigilar y convicción 3 sin cambios."
+    },
+    {
+     "fecha": "2026-12-20",
+     "cambio": "Resultados del 1T fiscal 2027 (17-dic): ingresos 63.610 M$ (+366%), BPA ajustado 39,93 $ (>38,44 $ esperado), FCF ajustado 36.520 M$; guía 2T de 68.000 M$, en línea con el consenso, y aviso del CEO sobre la demanda. Precio 756,75 → 806,37 $ (FMP, 18-dic; −6,2% ese día). PER ~4,8x anualizado. Veredicto Vigilar y convicción 3 sin cambios."
     }
    ]
   },
@@ -262,8 +630,8 @@
    "veredicto": "Vigilar",
    "conviccion": 3,
    "fecha_creacion": "2026-10-15",
-   "fecha_actualizacion": "2026-12-14",
-   "resumen": "Fabricante de chips de IA del tamaño de una oblea. Desde el último refresco hay dos novedades de signo contrario: un acuerdo con Nvidia (1-dic) para combinar sus sistemas en inferencia de gama alta, que reduce el riesgo de quedar aislada frente al líder, y un informe del WSJ según el cual los ingresos de OpenAI —su gran cliente— van casi un 20% por debajo del plan; además, según Trefis, la empresa reconoció en noviembre retrasos en las primeras fases del contrato con OpenAI por falta de capacidad de centros de datos. La acción ha oscilado con fuerza (+25% el 1-dic, −17,7% el 4-dic) y cotiza a 105,3 $ (11-dic, FMP), ~25 veces la guía de ventas de 2026. Convicción 3/5: sigue en Vigilar hasta ver margen GAAP y clientes más diversificados.",
+   "fecha_actualizacion": "2026-12-20",
+   "resumen": "Fabricante de chips de IA del tamaño de una oblea. La acción ha pasado de 105,3 $ (11-dic) a 142,5 $ (18-dic, FMP), +35% en una semana, impulsada por el rebote de los semiconductores y la entrada de Susquehanna con objetivo de 150 $ (16-dic, +17,1% en el día), sin noticias del negocio. Lo de fondo no cambia: acuerdo técnico con Nvidia a favor; dependencia de OpenAI, cuyos ingresos van ~20% por debajo de su plan y cuyo primer despliegue va con retraso, en contra. A ~34 veces las ventas de 2026 el precio ya descuenta que 2027 salga bien. Convicción 3/5: Vigilar hasta ver margen GAAP y clientes más diversificados.",
    "negocio": "Diseña el Wafer-Scale Engine, un único chip que ocupa toda la oblea de silicio, y lo vende como sistemas (CS-3/CS-4) o como capacidad en su propia nube de inferencia. En el 2T 2026 la nube y los servicios ya fueron el 61% de los ingresos (127,7 M$, +287%) frente al hardware (82,1 M$, +17%). El giro hacia la nube acelera el crecimiento pero exige alquilar centros de datos, lo que explica la caída del margen.",
    "pros": [
     "Crecimiento muy rápido: ingresos 'core' del 2T 2026 de 209,9 M$ (+103% interanual), con guía anual elevada a 880–890 M$.",
@@ -280,7 +648,8 @@
     "Presión vendedora: desbloqueos de acciones de hasta 19,4 millones de títulos (~8% del capital) cada dos semanas hasta finales de octubre, y el CEO y el CTO vendieron más de 240 M$ entre el 20-ago y el 25-sep.",
     "Ventas de insiders: el CEO Andrew Feldman y el CTO Sean Lie han vendido más de 240 M$ en acciones (planes 10b5-1), y un informe de SemiAnalysis (30-sep, no confirmado por las empresas) afirma que el nivel 'Ultrafast' del último modelo de OpenAI usa GPUs de Nvidia y no Cerebras.",
     "Brecha enorme entre cifras 'core' y GAAP: margen bruto GAAP del 20% y pérdida neta GAAP de 161 M$ en el 3T; los ingresos de hardware cayeron un 29%.",
-    "Dependencia de OpenAI más frágil: retrasos reconocidos en noviembre en las primeras fases del contrato (Trefis) y un informe del WSJ (3-dic) que sitúa los ingresos de OpenAI casi un 20% por debajo de su plan interno."
+    "Dependencia de OpenAI más frágil: retrasos reconocidos en noviembre en las primeras fases del contrato (Trefis) y un informe del WSJ (3-dic) que sitúa los ingresos de OpenAI casi un 20% por debajo de su plan interno.",
+    "La subida del 16-dic (+17,1%) llegó sin noticias de la empresa: más del doble que el semiconductor típico ese día (Trefis). El precio se mueve con el sentimiento sobre la IA, no con los datos del negocio."
    ],
    "competencia": {
     "posicion": "Compite contra Nvidia en el mismo cliente (los laboratorios de IA y los hiperescaladores), que además diseñan sus propios chips. Su diferencial es la velocidad en inferencia; su debilidad, la escala, el ecosistema de software (CUDA) y la dependencia de pocos contratos.",
@@ -303,6 +672,11 @@
     ]
    },
    "catalizadores": [
+    {
+     "evento": "Susquehanna inicia cobertura con Positive y objetivo de 150 $; la acción sube un 17,1% en un día de rebote general de los semiconductores (mediana del sector +6,7%), sin noticias propias",
+     "fecha": "2026-12-16 (ocurrido)",
+     "impacto": "positivo"
+    },
     {
      "evento": "Acuerdo con Nvidia para combinar sus racks GB300 NVL72 con los sistemas CS-3 en inferencia 'premium' (sin cifras); la acción llegó a subir un 26,7%",
      "fecha": "2026-12-01 (ocurrido)",
@@ -351,9 +725,9 @@
     "Acción recién salida a bolsa, con poco historial y alta volatilidad (rango 134–386 $ en cinco meses)."
    ],
    "valoracion": {
-    "precio": 105.31,
+    "precio": 142.52,
     "moneda": "USD",
-    "fecha_precio": "2026-12-11",
+    "fecha_precio": "2026-12-18",
     "per": null,
     "ev_ebit": null,
     "fcf_yield_pct": null,
@@ -364,7 +738,7 @@
      "bajo": null,
      "alto": null
     },
-    "comentario": "Capitalización de ~23.856 M$ (FMP, 11-dic) sobre la guía 'core' de ventas 2026 de 940–960 M$: ~25x ventas. Si se cumple el 'triplicar ingresos en 2027' (2.800–2.900 M$ según MyStockResearch; la empresa no da la base), serían ~8,4x ventas 2027. Margen operativo GAAP del 3T: −106% (incluye remuneración en acciones). Sin beneficio ni flujo de caja positivos no fijo rango de interés."
+    "comentario": "Capitalización de ~32.285 M$ (FMP, 18-dic) sobre la guía 'core' de ventas 2026 de 940–960 M$: ~34x ventas (antes ~25x). Si se cumple el 'triplicar ingresos en 2027' (2.800–2.900 M$ según MyStockResearch; la empresa no da la base), serían ~11x ventas 2027. Margen operativo GAAP del 3T: −106% (incluye remuneración en acciones). Cartera de pedidos firmados de 26.100 M$ a final de septiembre, mayoritariamente de OpenAI (Trefis). Sin beneficio ni flujo de caja positivos no fijo rango de interés."
    },
    "vs_divulgadores": "Coincido con Dan en que la caída desde la salida a bolsa es normal y en que la tecnología es diferencial en inferencia. Discrepo en tres puntos. 1) Que Brad Gerstner (Altimeter) comprara a ~221 $ no es un argumento de valoración: un fondo de capital riesgo puede tener horizontes y objetivos distintos de los tuyos. Además, no he podido verificar el precio medio ni el peso del 16% que cita Dan; una fuente habla de una posición de unos 2.000 M$. 2) El margen bruto bajando y las pérdidas operativas no aparecen en el vídeo, y son la clave para saber si Cerebras puede ser un negocio rentable además de una buena tecnología. 3) Los '57 veces más rápido que Nvidia' son pruebas en modelos concretos; la decisión de OpenAI de usar Nvidia para su modo más rápido demuestra que el cliente no elige solo por velocidad. Altman llamó a Cerebras 'socio cercano', pero no desmintió qué chips usa ese modo. El propio Dan espera a que la acción haga suelo y no la ha comprado todavía, lo cual es coherente. Actualización 14-dic: el acuerdo con Nvidia no tiene términos económicos públicos; tomarlo como validación comercial sería adelantarse. Lo que sí es cuantificable (retrasos con OpenAI, ingresos de OpenAI por debajo del plan) va en contra de la tesis de crecimiento.",
    "que_cambiaria_mi_opinion": "Subiría la convicción si: el margen bruto vuelve por encima del 45%, OpenAI baja de la mitad de los ingresos con clientes nuevos (AWS, AMD, soberanos), y la empresa se acerca al equilibrio operativo en 2027. La bajaría si: OpenAI recorta compromisos, el margen cae por debajo del 35% o la empresa necesita ampliar capital.",
@@ -460,6 +834,13 @@
      "url": "https://www.trefis.com/stock/cbrs/articles/633664/what-sent-cerebras-stock-higher/2026-12-10",
      "fecha": "2026-12-10",
      "postura_autor": "neutral"
+    },
+    {
+     "canal": "Trefis",
+     "titulo": "What Is Behind The Move In Cerebras Stock?",
+     "url": "https://www.trefis.com/stock/cbrs/articles/635883/what-is-behind-the-move-in-cerebras-stock/2026-12-17",
+     "fecha": "2026-12-17",
+     "postura_autor": "neutral"
     }
    ],
    "historial": [
@@ -482,325 +863,10 @@
     {
      "fecha": "2026-12-14",
      "cambio": "Refresco: acuerdo técnico con Nvidia (1-dic, +25% intradía), primer despliegue en Brasil (7-dic) y, en contra, retrasos en el contrato de OpenAI (Trefis) e informe del WSJ sobre ingresos de OpenAI ~20% por debajo de plan (3-dic). Precio 82,67 → 105,31 $ (FMP, 11-dic), ~25x ventas 2026. Veredicto Vigilar y convicción 3 sin cambios."
-    }
-   ]
-  },
-  {
-   "sector": "finanzas",
-   "estado": "actualizada",
-   "fecha_creacion": "2026-10-18",
-   "fecha_actualizacion": "2026-12-14",
-   "historial": [
-    {
-     "fecha": "2026-10-18",
-     "cambio": "Creada a partir del estudio sectorial de bancos de inversión y brókers."
     },
     {
-     "fecha": "2026-11-15",
-     "cambio": "Resultados del 3T (21-oct): beneficio 50,3 M€ (+29%), ligeramente por debajo del consenso; previsión 2026 confirmada, recompra de hasta 100 M€ y compras de consejeros (~2,55 M€). Precio 25,28 → 22,76 € (13-nov), dentro del rango de 21–24 €; PER ~11,6x. Veredicto Vigilar → Interesante; convicción 3 sin cambios. FMP no da datos de este valor: precio de boerse.de."
-    },
-    {
-     "fecha": "2026-12-14",
-     "cambio": "Refresco: precio 22,76 → 24,74 € (Xetra, 11-dic), ligeramente por encima del rango de 21–24 €; PER ~12,7x. La recompra de hasta 100 M€ ya está en marcha (hasta mayo de 2027), lo que despeja una de las condiciones de la tesis. Exane BNP Paribas: Outperform, objetivo 39 € (3-dic). Veredicto Interesante y convicción 3 sin cambios."
-    }
-   ],
-   "id": "ftk",
-   "ticker": "FTK.DE",
-   "empresa": "flatexDEGIRO",
-   "veredicto": "Interesante",
-   "conviccion": 3,
-   "resumen": "El mayor bróker online europeo confirmó en el 3T su previsión de 200–230 M€ de beneficio para 2026, tiene en marcha una recompra de hasta 100 M€ (hasta mayo de 2027) y sus consejeros compraron ~2,55 M€ en acciones en octubre. La acción ha rebotado a 24,74 € (Xetra, 11-dic), ~12,7 veces el beneficio previsto y ya ligeramente por encima del rango de interés (21–24 €). Exane BNP Paribas la cubre con Outperform y objetivo de 39 € (3-dic). Lo que frena: comisiones que crecen poco (+6%) y captación lenta. Convicción 3/5; se mantiene en Interesante, aunque el margen de seguridad por precio se ha estrechado.",
-   "negocio": "Bróker online en Europa (DEGIRO y flatex): comisiones por operación (102 M€ en el 2T), intereses sobre el efectivo y depósitos para terceros (11.000–12.000 M€).",
-   "pros": [
-    "Beneficio neto del 1S de 115 M€ (+41%) y más de 100.000 M€ en custodia.",
-    "Valoración baja: ~12–13,5x el beneficio de 2026 frente a ~33x de Interactive Brokers.",
-    "Catalizadores propios: reforma de pensiones alemana (enero 2027) e integración de DEGIRO (final de 2027).",
-    "3T: previsión anual confirmada, recompra de hasta 100 M€ y compras de consejeros por ~2,55 M€ a 25,3–25,8 €, por encima del precio actual (Goldesel, 21-oct).",
-    "La recompra de hasta 100 M€ ya está en marcha (plazo hasta finales de mayo de 2027) y Exane BNP Paribas inicia/mantiene Outperform con objetivo de 39 € (3-dic)."
-   ],
-   "contras": [
-    "Crisis de gobierno corporativo: dimisión del presidente del consejo por desacuerdos estratégicos (10-sep, −7,9%).",
-    "Captación más lenta (altas brutas del 2T −13%) frente a neobrókers que remuneran el efectivo; Deutsche Bank la rebaja a Mantener con objetivo de 31 €.",
-    "El 3T quedó algo por debajo del consenso (ingresos 150,3 M€ frente a 154,5 M€; beneficio 50,3 M€ frente a 51,6 M€) y el crecimiento depende cada vez más de los intereses (+33%) que de las comisiones (+6%)."
-   ],
-   "competencia": {
-    "posicion": "Líder por volumen en Europa, pero pierde atractivo frente a Trade Republic y Scalable en el cliente joven que busca cuenta remunerada.",
-    "rivales": [
-     {
-      "nombre": "Trade Republic",
-      "ticker": "(privada)",
-      "comentario": "10 millones de clientes y efectivo remunerado al tipo del BCE."
-     },
-     {
-      "nombre": "Interactive Brokers",
-      "ticker": "IBKR",
-      "comentario": "Rival en el inversor activo europeo."
-     },
-     {
-      "nombre": "eToro",
-      "ticker": "ETOR",
-      "comentario": "Más centrado en cripto y social trading."
-     }
-    ]
-   },
-   "catalizadores": [
-    {
-     "evento": "Resultados del 3T 2026 (ocurrido): beneficio de 50,3 M€ (+29%) y ingresos de 150,3 M€ (+14%), algo por debajo del consenso; previsión anual confirmada y recompra de hasta 100 M€",
-     "fecha": "2026-10-21 (ocurrido)",
-     "impacto": "positivo"
-    },
-    {
-     "evento": "Reforma de pensiones en Alemania",
-     "fecha": "enero 2027",
-     "impacto": "positivo"
-    },
-    {
-     "evento": "Nuevos objetivos a medio plazo (los de 2027 ya están superados)",
-     "fecha": "2027-02-24",
-     "impacto": "incierto"
-    },
-    {
-     "evento": "Recompra de hasta 100 M€ en marcha (~3,7% de la capitalización), con plazo hasta finales de mayo de 2027",
-     "fecha": "en curso hasta 2027-05",
-     "impacto": "positivo"
-    }
-   ],
-   "riesgos": [
-    "Que el desacuerdo en el consejo esconda un cambio de estrategia o problemas no conocidos.",
-    "Bajadas de tipos del BCE (un tercio de los ingresos son intereses)."
-   ],
-   "valoracion": {
-    "precio": 24.74,
-    "moneda": "EUR",
-    "fecha_precio": "2026-12-11",
-    "per": 12.7,
-    "ev_ebit": null,
-    "fcf_yield_pct": null,
-    "crecimiento_ventas_pct": 26.0,
-    "margen_operativo_pct": null,
-    "deuda_neta_ebitda": null,
-    "rango_interes": {
-     "bajo": 21,
-     "alto": 24
-    },
-    "comentario": "Precio 24,74 € (cierre de Xetra, 11-dic, aktiencheck). Capitalización ~2.720 M€ (110 M de acciones) sobre un beneficio previsto de 200–230 M€: ~12,7x en el punto medio. Rango de interés = 10,5–12 veces (21–24 €): el precio está un ~3% por encima del techo. La recompra de hasta 100 M€ equivale a ~3,7% del capital y corre hasta finales de mayo de 2027. Consejeros compraron 100.000 acciones el 19-oct a 25,29–25,77 €. FMP no da datos de este valor."
-   },
-   "vs_divulgadores": "No procede de un divulgador: tesis elaborada a partir del estudio sectorial de bancos de inversión, brókers y neobancos que pidió Alejandro (octubre 2026).  Actualización 15-nov: análisis como Aktienwelt360 la ven «demasiado barata» a 24 €, pero ese medio declara que recomienda la acción; las cifras de distintas fuentes sobre el 3T no coinciden del todo (crecimiento interanual frente a trimestral), así que me quedo con las de la previsión confirmada.",
-   "que_cambiaria_mi_opinion": "La bajaría a Vigilar si el 4T pone en riesgo el suelo de 200 M€ (necesita ~35 M€ de beneficio en el trimestre), si la recompra no arranca o si la captación neta trimestral baja de 1.000 M€. La subiría si los objetivos de febrero de 2027 implican crecimiento de comisiones de doble dígito.",
-   "relacion_cartera": "No tienes ningún financiero: diversificaría de verdad una cartera que depende sobre todo del gasto en IA (META, GOOGL, AMZN, MSFT, ASML, AVGO, MRVL). Al ser cliente de DEGIRO, conoces el producto desde dentro.",
-   "fuentes": [
-    {
-     "canal": "Estudio sectorial (Claude)",
-     "titulo": "Bancos de inversión y brókers · octubre 2026",
-     "url": "https://claude.ai/code/artifact/e1fe2e5e-072b-4c3a-9bb4-72e41100f39b",
-     "fecha": "2026-10-18",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "Investing.com",
-     "titulo": "flatexDEGIRO Q2 2026 earnings call transcript",
-     "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-flatexdegiro-lifts-outlook-after-strong-q2-2026-93CH-4807923",
-     "fecha": "2026-07",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "wallstreet-online",
-     "titulo": "Deutsche Bank senkt Kursziel um ein Drittel",
-     "url": "https://www.wallstreet-online.de/nachricht/21527650-flatexdegiro-deutsche-bank-kursziel-drittel",
-     "fecha": "2026-10-15",
-     "postura_autor": "bajista"
-    },
-    {
-     "canal": "ms-aktuell",
-     "titulo": "Warum die Aktie fast 8 Prozent verlor",
-     "url": "https://ms-aktuell.de/welt/flatexdegiro-aktie-12-09-2026/",
-     "fecha": "2026-09-12",
-     "postura_autor": "bajista"
-    },
-    {
-     "canal": "Goldesel",
-     "titulo": "flatexDEGIRO Aktie: Q3 verfehlt Erwartungen, Ausblick bestätigt, Aktienrückkauf geplant",
-     "url": "https://goldesel.de/aktien/news/flatexdegiro-aktie-q3-verfehlt-erwartungen-ausblick-bestatigt-aktienruckkauf-geplant",
-     "fecha": "2026-10-21",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "Aktienwelt360",
-     "titulo": "Analyse: Darum ist die Flatex-Aktie bei 24 Euro zu günstig",
-     "url": "https://www.aktienwelt360.de/2026/10/29/analyse-darum-ist-die-flatex-aktie-bei-24-euro-zu-guenstig/",
-     "fecha": "2026-10-29",
-     "postura_autor": "alcista"
-    },
-    {
-     "canal": "boerse.de",
-     "titulo": "Flatexdegiro-Aktie (cotización)",
-     "url": "https://www.boerse.de/aktien/Flatexdegiro-Aktie/DE000FTG1111",
-     "fecha": "2026-11-13",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "aktiencheck",
-     "titulo": "flatexDEGIRO-Aktie: MDAX-Verlierer des Tages (11.12.2026)",
-     "url": "https://aktiencheck.de/artikel/flatexdegiro-aktie-mdax-verlierer-des-tages-2026-12-11",
-     "fecha": "2026-12-11",
-     "postura_autor": "neutral"
-    }
-   ]
-  },
-  {
-   "sector": "finanzas",
-   "estado": "actualizada",
-   "fecha_creacion": "2026-10-18",
-   "fecha_actualizacion": "2026-12-14",
-   "historial": [
-    {
-     "fecha": "2026-10-18",
-     "cambio": "Creada a partir del estudio sectorial de bancos de inversión y brókers."
-    },
-    {
-     "fecha": "2026-11-15",
-     "cambio": "Resultados del 3T (12-nov): beneficio récord de 1.091,6 M$, ROE 32%, 142,6 M de clientes; morosidad de 90+ días del 6,9% al 7,3% (umbral de alerta: 7,5%). Precio 14,56 → 13,22 $ (FMP, 13-nov) tras caer a 11,83 $ y rebotar un 11,7% con los resultados; PER ~14,6x. Veredicto Interesante y convicción 3 sin cambios."
-    },
-    {
-     "fecha": "2026-12-14",
-     "cambio": "Día del inversor (8-dic): objetivos 2031 (ROE > 40%) y recompra de hasta 2.000 M$ (~3,2% de la capitalización). La acción subió un 8,5% el 9-dic. Precio 13,22 → 12,62 $ (FMP, 11-dic), dentro del rango de 12–13,2 $; PER ~14x. Morosidad sin datos nuevos. Veredicto Interesante y convicción 3 sin cambios."
-    }
-   ],
-   "id": "nu",
-   "ticker": "NU",
-   "empresa": "Nu Holdings (Nubank)",
-   "veredicto": "Interesante",
-   "conviccion": 3,
-   "resumen": "El neobanco más rentable de la región (beneficio récord de 1.091,6 M$ en el 3T, ROE del 32%, 142,6 millones de clientes) presentó en su día del inversor (8-dic) objetivos ambiciosos para 2031 —ROE por encima del 40%— y duplicó la recompra hasta 2.000 M$ (~3,2% de su valor en bolsa) tras agotar la anterior de 1.000 M$. La acción subió un 8,5% el 9-dic y está en 12,62 $ (11-dic, FMP), ~14 veces el beneficio anualizado y dentro del rango de interés. Lo que preocupa sigue igual: morosidad de 90+ días del 7,3% y coste del crédito casi al doble que hace un año. Convicción 3/5.",
-   "negocio": "Banco digital en Brasil, México y Colombia: tarjetas de crédito, préstamos personales, cuenta remunerada, inversión y seguros, con un coste de servicio de 1 $ al mes por cliente activo.",
-   "pros": [
-    "Rentabilidad excepcional para un banco: ROE del 33% y beneficio +49% interanual.",
-    "Captación barata y masiva: ~4 millones de clientes nuevos al trimestre; depósitos de 45.300 M$ a un coste del 88% del interbancario.",
-    "Licencia bancaria en México aprobada (16 millones de clientes) y Colombia por encima de lo esperado.",
-    "3T 2026: beneficio récord de 1.091,6 M$ (+31% a tipo de cambio neutro), ROE del 32%, eficiencia del 19,3% y cartera de crédito de 41.600 M$ (+33%) (6-K, 12-nov).",
-    "Recompra de hasta 2.000 M$ hasta final de 2027 (la anterior de 1.000 M$ se agotó) y objetivos 2031 de ROE > 40% y eficiencia del 15% (día del inversor, 8-dic)."
-   ],
-   "contras": [
-    "Morosidad de más de 90 días subiendo (6,9%, +35 pb) por la expansión hacia más riesgo.",
-    "Concentración en Brasil, con su riesgo macro y de divisa; parte del margen reciente viene del programa público Desenrola.",
-    "La morosidad de 90+ días sube del 6,9% al 7,3% y la de 15–90 días al 4,9%; el margen ajustado por riesgo baja del 12,4% al 12,1%: el crecimiento del crédito empieza a costar.",
-    "Los objetivos de 2031 son de la propia empresa y a cinco años; mientras, el coste del crédito subió a 1.790 M$ en el 3T desde 1.040 M$ y BofA (Infraponderar, objetivo 11 $) sigue escéptico."
-   ],
-   "competencia": {
-    "posicion": "Líder digital en Latinoamérica, con más clientes que cualquier banco tradicional brasileño en la parte minorista y costes muy inferiores.",
-    "rivales": [
-     {
-      "nombre": "Itaú Unibanco",
-      "ticker": "ITUB",
-      "comentario": "Mayor banco privado de Brasil."
-     },
-     {
-      "nombre": "MercadoLibre (Mercado Pago)",
-      "ticker": "MELI",
-      "comentario": "Rival en pagos y crédito digital."
-     },
-     {
-      "nombre": "Inter&Co",
-      "ticker": "INTR",
-      "comentario": "Neobanco brasileño más pequeño."
-     }
-    ]
-   },
-   "catalizadores": [
-    {
-     "evento": "Resultados del 3T 2026 (ocurrido): beneficio récord de 1.091,6 M$ y ROE del 32%, pero morosidad de 90+ días al 7,3%; la acción subió un 11,7% el 13-nov",
-     "fecha": "2026-11-12 (ocurrido)",
-     "impacto": "positivo"
-    },
-    {
-     "evento": "Día del inversor (ocurrido): objetivos para 2031 (ROE > 40%, ingreso mensual por cliente activo de 30 $, margen de intereses ajustado por riesgo del 12%, ratio de eficiencia del 15%) y nueva recompra de hasta 2.000 M$ hasta final de 2027",
-     "fecha": "2026-12-08 (ocurrido)",
-     "impacto": "positivo"
-    },
-    {
-     "evento": "Pleno funcionamiento bancario en México",
-     "fecha": "2026-2027",
-     "impacto": "positivo"
-    },
-    {
-     "evento": "Nu US (lanzado el 10-sep, en los 50 estados) y Nu Global (15-oct, 37 países): coste de hasta 100 pb de eficiencia en 2026 y 2027",
-     "fecha": "2026-2027",
-     "impacto": "incierto"
-    }
-   ],
-   "riesgos": [
-    "Deterioro del crédito si se frena la economía brasileña.",
-    "Depreciación del real frente al dólar.",
-    "Expansión a EE. UU. que consuma capital sin retorno."
-   ],
-   "valoracion": {
-    "precio": 12.62,
-    "moneda": "USD",
-    "fecha_precio": "2026-12-11",
-    "per": 14.0,
-    "ev_ebit": null,
-    "fcf_yield_pct": null,
-    "crecimiento_ventas_pct": 37.0,
-    "margen_operativo_pct": null,
-    "deuda_neta_ebitda": null,
-    "rango_interes": {
-     "bajo": 12,
-     "alto": 13.2
-    },
-    "comentario": "PER sobre el beneficio del 3T anualizado (1.091,6 × 4 ≈ 4.366 M$) con una capitalización de 61.060 M$ (FMP, 11-dic). Rango de interés = 13,5–15 veces el beneficio anualizado del 2T (12–13,2 $): el precio está dentro. La recompra de hasta 2.000 M$ (9-dic-2026 a 31-dic-2027) equivale a ~3,2% de la capitalización. Consenso de objetivos 17,19 $ (247 Wall St.), pero BofA mantiene Infraponderar con objetivo de 11 $ y Susquehanna recorta a 13 $."
-   },
-   "vs_divulgadores": "No procede de un divulgador: tesis elaborada a partir del estudio sectorial de bancos de inversión, brókers y neobancos que pidió Alejandro (octubre 2026). ",
-   "que_cambiaria_mi_opinion": "La subiría si la morosidad de 90+ días vuelve por debajo del 7% manteniendo el crecimiento del crédito por encima del 25%, o si el precio baja a 12 $ sin deterioro. La bajaría si la morosidad de 90+ días supera el 7,5% (ya está en 7,3%) o si el ROE cae del 25%.",
-   "relacion_cartera": "No tienes ningún financiero: diversificaría de verdad una cartera que depende sobre todo del gasto en IA (META, GOOGL, AMZN, MSFT, ASML, AVGO, MRVL). Además añadiría exposición a mercados emergentes, que hoy no tienes.",
-   "fuentes": [
-    {
-     "canal": "Estudio sectorial (Claude)",
-     "titulo": "Bancos de inversión y brókers · octubre 2026",
-     "url": "https://claude.ai/code/artifact/e1fe2e5e-072b-4c3a-9bb4-72e41100f39b",
-     "fecha": "2026-10-18",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "Stock Titan",
-     "titulo": "Nu Holdings Q2 2026 6-K",
-     "url": "https://www.stocktitan.net/sec-filings/NU/6-k-nu-holdings-ltd-current-report-foreign-issuer-b2dec17c9f33.html",
-     "fecha": "2026-08-13",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "Yahoo Finance (GuruFocus)",
-     "titulo": "Nu Holdings Q2 2026 Earnings Call Highlights",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/nu-holdings-ltd-nu-q2-030318954.html",
-     "fecha": "2026-08",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "TipRanks",
-     "titulo": "Nu Holdings forecast",
-     "url": "https://www.tipranks.com/stocks/NU/forecast",
-     "fecha": "2026-10-18",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "SEC (6-K)",
-     "titulo": "Nu Holdings 3Q26 earnings release",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001691493/000129281426005273/nupr3q26_6k.htm",
-     "fecha": "2026-11-12",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "MarketBeat",
-     "titulo": "NU Q3 2026 Earnings Results & Call Transcript",
-     "url": "https://www.marketbeat.com/earnings/reports/2026-11-12-nu-holdings-ltd-stock/",
-     "fecha": "2026-11-12",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "247 Wall St.",
-     "titulo": "Nubank Stock Jumps 8.5% on a $2 Billion Buyback",
-     "url": "https://247wallst.com/investing/2026/12/10/nubank-stock-jumps-8-5-on-a-2-billion-buyback/",
-     "fecha": "2026-12-10",
-     "postura_autor": "neutral"
+     "fecha": "2026-12-20",
+     "cambio": "Precio 105,31 → 142,52 $ (FMP, 18-dic), +35% en la semana: inicio de cobertura de Susquehanna (Positive, 150 $) y rebote de semis el 16-dic (+17,1%), sin noticias propias. Valoración sube a ~34x ventas 2026. Veredicto Vigilar y convicción 3 sin cambios."
     }
    ]
   },
@@ -1488,6 +1554,526 @@
    ]
   },
   {
+   "sector": "finanzas",
+   "estado": "actualizada",
+   "fecha_creacion": "2026-10-18",
+   "fecha_actualizacion": "2026-12-20",
+   "historial": [
+    {
+     "fecha": "2026-10-18",
+     "cambio": "Creada a partir del estudio sectorial de bancos de inversión y brókers."
+    },
+    {
+     "fecha": "2026-11-15",
+     "cambio": "Refresco semanal: precio 882,15 → 916,56 $ (FMP, 13-nov); ~2,46x valor contable, lejos del rango de 750–800 $. Fed sin cambios el 28-oct. Sin noticias propias. Veredicto Vigilar y convicción 3 sin cambios."
+    },
+    {
+     "fecha": "2026-11-23",
+     "cambio": "Refresco: precio 916,56 → 790,69 $ (FMP, 20-nov); peor semana desde marzo de 2020 (más de -13%). Entra en el rango de interés (750–800 $, ~2,12x valor contable). Causa macro: salida de la IA, ciberincidente en proveedores del sector y subida de tipos casi segura el 9-dic. Veredicto Vigilar → Interesante; convicción 3 sin cambios porque el beneficio del 3T está inflado por el trading."
+    },
+    {
+     "fecha": "2026-12-20",
+     "cambio": "Refresco: precio 790,69 → 822,92 $ (FMP, 18-dic), ~2,21x valor contable, ~3% por encima del rango de 750–800 $. Sector (Reuters vía Kitco, 17-dic): JPMorgan, Bank of America, Morgan Stanley y Goldman ya caen un 20% o más desde máximos; los ETF bancarios KBE y KRE encadenaron 12 sesiones a la baja hasta el 15-dic, la peor racha desde su creación. Causas: menos entusiasmo por el capex de IA, curva de tipos 2-10 años en su punto más plano en dos años, M&A global −41% en el 3T frente al 2T, Bank of America prevé comisiones de banca de inversión ~10% menores en el 4T y Jefferies rebaja los financieros de EE. UU. a neutral; el consenso (LSEG) espera que el beneficio financiero del S&P 500 crezca un 7,5% en 2027 frente al 17,7% de 2026. Veredicto Interesante y convicción 3 sin cambios."
+    }
+   ],
+   "id": "gs",
+   "ticker": "GS",
+   "empresa": "Goldman Sachs",
+   "veredicto": "Interesante",
+   "conviccion": 3,
+   "resumen": "Segundo mejor trimestre de su historia en el 3T (18.680 M$ de ingresos, +23%, BPA de 17,01 $), pero el sector ha entrado en mercado bajista: según Reuters (17-dic) Goldman cae un 20% o más desde máximos, con el M&A global −41% en el 3T frente al 2T y Bank of America previendo comisiones de banca de inversión ~10% menores en el 4T. Es el banco más expuesto a ese frenazo. A 822,92 $ (18-dic, FMP), ~2,21 veces el valor contable, ha vuelto a salir por poco del rango de interés (750–800 $). Veredicto Interesante, convicción 3/5: el precio pide poco, pero el beneficio del 3T no es repetible y el 4T llegará más flojo.",
+   "negocio": "Banca de inversión (3.224 M$ de comisiones en el 3T), mercados (renta variable 6.441 M$, renta fija 3.471 M$) y gestión de activos y patrimonios (5.051 M$, 4,1 billones supervisados).",
+   "pros": [
+    "Asesoramiento récord (1.654 M$, +18%) y salidas a bolsa y ampliaciones +43%.",
+    "Gestión de activos y patrimonios creciendo un 14% con comisiones récord: más ingresos recurrentes.",
+    "Dividendo +25% (5 $ por trimestre) y recompras de 3.000 M$."
+   ],
+   "contras": [
+    "Cartera de operaciones pendientes por debajo de junio y de finales de 2025; las fusiones mundiales cayeron un 41% trimestral.",
+    "CET1 bajando del 12,9% al 12,4%; consenso «Mantener» con recortes de objetivo de Citi y KBW esta semana.",
+    "Peor semana desde marzo de 2020 (más de -13%, 16–20 nov) y cinco sesiones seguidas de caídas: con el mercado en corrección y el VIX cerca de 40, el trading del 4T puede no repetir el 3T.",
+    "Es el gran banco más dependiente de la banca de inversión justo cuando el M&A global cae un 41% trimestral (3T) y Bank of America anticipa comisiones del sector ~10% menores en el 4T (Reuters, 17-dic)."
+   ],
+   "competencia": {
+    "posicion": "Número uno mundial en asesoramiento de fusiones; más dependiente del ciclo que Morgan Stanley y JPMorgan.",
+    "rivales": [
+     {
+      "nombre": "Morgan Stanley",
+      "ticker": "MS",
+      "comentario": "Más estable gracias a patrimonios."
+     },
+     {
+      "nombre": "JPMorgan",
+      "ticker": "JPM",
+      "comentario": "Más diversificado."
+     },
+     {
+      "nombre": "Evercore",
+      "ticker": "EVR",
+      "comentario": "Boutique de asesoramiento pura, más volátil."
+     }
+    ]
+   },
+   "catalizadores": [
+    {
+     "evento": "Decisión de la Fed (ocurrido): mantiene los tipos en 3,75–4,00% con dos votos a favor de subir",
+     "fecha": "2026-10-28 (ocurrido)",
+     "impacto": "incierto"
+    },
+    {
+     "evento": "Reunión de la Fed (ocurrido): sube 25 pb hasta 4,00–4,25% por unanimidad (12-0) y la mediana prevé dos subidas más en 2027 (hasta ~4,6%)",
+     "fecha": "2026-12-09 (ocurrido)",
+     "impacto": "negativo"
+    },
+    {
+     "evento": "Resultados del 4T 2026",
+     "fecha": "mediados de enero 2027",
+     "impacto": "incierto"
+    }
+   ],
+   "riesgos": [
+    "Normalización del trading tras un trimestre récord.",
+    "Tipos altos que frenen fusiones y salidas a bolsa.",
+    "Ruido sobre la sucesión del CEO.",
+    "Mercado bajista en bancos (dic-2026): ≥20% de caída desde máximos en los grandes, curva plana y desaceleración de operaciones corporativas; el consenso recorta el crecimiento del beneficio financiero 2027 al 7,5% (LSEG vía Reuters)."
+   ],
+   "valoracion": {
+    "precio": 822.92,
+    "moneda": "USD",
+    "fecha_precio": "2026-12-18",
+    "per": null,
+    "ev_ebit": null,
+    "fcf_yield_pct": null,
+    "crecimiento_ventas_pct": null,
+    "margen_operativo_pct": null,
+    "deuda_neta_ebitda": null,
+    "rango_interes": {
+     "bajo": 750,
+     "alto": 800
+    },
+    "comentario": "Cotiza a ~2,21 veces el valor contable (372,64 $ por acción) a 822,92 $ (FMP, 18-dic). Rango de interés = 2,0–2,15 veces (750–800 $): el precio está ~3% por encima del techo. BPA del 3T anualizado ~68 $ (≈12,1x), pero inflado por el trading. Rango anual 770,09–1.153,99 $ (FMP). Consenso 1.050,55 $ (Mantener, octubre)."
+   },
+   "vs_divulgadores": "No procede de un divulgador: tesis elaborada a partir del estudio sectorial de bancos de inversión, brókers y neobancos que pidió Alejandro (octubre 2026). ",
+   "que_cambiaria_mi_opinion": "La subiría si la cartera de operaciones vuelve a crecer en el 4T o si el precio baja a 750–800 $. La bajaría si la renta variable cae más de un 30% sin compensación en banca de inversión.",
+   "relacion_cartera": "No tienes ningún financiero: diversificaría de verdad una cartera que depende sobre todo del gasto en IA (META, GOOGL, AMZN, MSFT, ASML, AVGO, MRVL). Es la más cíclica de los grandes bancos.",
+   "fuentes": [
+    {
+     "canal": "Estudio sectorial (Claude)",
+     "titulo": "Bancos de inversión y brókers · octubre 2026",
+     "url": "https://claude.ai/code/artifact/e1fe2e5e-072b-4c3a-9bb4-72e41100f39b",
+     "fecha": "2026-10-18",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "Goldman Sachs",
+     "titulo": "Third Quarter 2026 Earnings Results",
+     "url": "https://www.goldmansachs.com/pressroom/press-releases/2026/2026-10-13-q3-results",
+     "fecha": "2026-10-13",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "SEC",
+     "titulo": "3Q26 GS Earnings Results",
+     "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000529/a3q26gsearningsresults.htm",
+     "fecha": "2026-10-13",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "Defense World / MarketBeat",
+     "titulo": "Citigroup cuts Goldman Sachs target to $1,000",
+     "url": "https://www.defenseworld.net/2026/10/15/the-goldman-sachs-group-nysegs-price-target-cut-to-1000-00-by-analysts-at-citigroup.html",
+     "fecha": "2026-10-15",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "StockAnalysis",
+     "titulo": "Fed holds rates steady at 3.75% to 4.00% in a 10-2 vote",
+     "url": "https://stockanalysis.com/news/fed-holds-rates-steady-oct-2026/",
+     "fecha": "2026-10-28",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "CEO Economy (Bloomberg)",
+     "titulo": "US bank stocks have their worst week since April 2025 as Goldman and Morgan Stanley drop more than 13%",
+     "url": "https://ceoeconomy.com/article/bank-stocks-worst-week-since-april-2025",
+     "fecha": "2026-11-20",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "BigGo Finance",
+     "titulo": "Fed December Rate Hike Odds Jump to 97% as Waller Floats Half-Point Move",
+     "url": "https://finance.biggo.com/news/78ad00f8-6255-4ebc-9b35-179f5a35e276",
+     "fecha": "2026-11-20",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "Trefis",
+     "titulo": "Why Is Goldman Sachs Stock Falling?",
+     "url": "https://www.trefis.com/stock/gs/articles/627828/why-is-goldman-sachs-stock-falling/2026-11-23",
+     "fecha": "2026-11-23",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "StockAnalysis",
+     "titulo": "Fed raises rates by 0.25% to 4–4.25%, projects two more hikes in 2027",
+     "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/",
+     "fecha": "2026-12-09",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "Kitco (Reuters)",
+     "titulo": "US bank stocks endure worst rout in decades as pitfalls multiply",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-12-17/us-bank-stocks-endure-worst-rout-decades-pitfalls-multiply",
+     "fecha": "2026-12-17",
+     "postura_autor": "neutral"
+    }
+   ]
+  },
+  {
+   "sector": "finanzas",
+   "estado": "actualizada",
+   "fecha_creacion": "2026-10-18",
+   "fecha_actualizacion": "2026-12-20",
+   "historial": [
+    {
+     "fecha": "2026-10-18",
+     "cambio": "Creada a partir del estudio sectorial de bancos de inversión y brókers."
+    },
+    {
+     "fecha": "2026-11-15",
+     "cambio": "Resultados del 3T (28-oct) muy por encima de lo esperado: ingresos 1.170 M$ (+12%), BPA ajustado 4,28 $ frente a 2,48 $, cartera de mandatos récord. Precio 254,59 → 296,35 $ (FMP, 13-nov); PER a 12 meses ~17x (TIKR). Convicción 2 → 3; veredicto Vigilar sin cambios porque el precio ya descuenta parte de la mejora. Rango de interés pendiente de recalcular cuando haya consenso 2027 actualizado."
+    },
+    {
+     "fecha": "2026-11-23",
+     "cambio": "Refresco: precio 296,35 → 271,82 $ (FMP, 20-nov) con la peor semana de los bancos de inversión desde abril de 2025; sin noticias propias. PER a 12 meses ~15,6x, aún por encima del rango de interés (225–245 $). Fed: subida casi segura el 9-dic. Veredicto Vigilar y convicción 3 sin cambios."
+    },
+    {
+     "fecha": "2026-12-20",
+     "cambio": "Refresco: precio 271,82 → 278,85 $ (FMP, 18-dic), PER a 12 meses ~16x, por encima del rango (225–245 $). Nuevo contra: frenazo del M&A (−41% trimestral en el 3T) y previsión de comisiones de banca de inversión ~10% menores en el 4T (Reuters, 17-dic). Veredicto Vigilar y convicción 3 sin cambios."
+    }
+   ],
+   "id": "evr",
+   "ticker": "EVR",
+   "empresa": "Evercore",
+   "veredicto": "Vigilar",
+   "conviccion": 3,
+   "resumen": "La boutique de asesoramiento más pura. El 3T fue excelente (sexto récord trimestral seguido, 1.170 M$ de ingresos, +12%, y BPA ajustado de 4,28 $ frente a 2,48 $ esperado), pero el contexto se ha girado: según Reuters (17-dic) el M&A global cayó un 41% en el 3T frente al 2T y Bank of America anticipa comisiones de banca de inversión ~10% menores en el 4T. A 278,85 $ (18-dic, FMP), ~16 veces el beneficio a 12 meses, sigue por encima del rango de interés (225–245 $). Convicción 3/5: buen negocio, pero las estimaciones de 2027 tienen más riesgo de bajar que de subir.",
+   "negocio": "Asesoramiento en fusiones y reestructuraciones (776 M$ en el 2T), aseguramiento de emisiones y research/trading institucional; pequeña gestión de patrimonios.",
+   "pros": [
+    "Ingresos del 2T +19% (990 M$) con aseguramiento +201%.",
+    "Valoración baja respecto al ciclo: ~13,8x BPA 2026e y ~11,4x 2027e; 823 M$ devueltos al accionista en el año.",
+    "3T 2026 muy por encima de lo esperado: ingresos de 1.170 M$ (+12%, unos 243 M$ más que el consenso), asesoramiento 1.010 M$ (+14%) y BPA ajustado 4,28 $ frente a 2,48 $ (TIKR, 28-oct).",
+    "Cartera de mandatos en récord y reponiéndose a buen ritmo, según John Weinberg; margen operativo ajustado del 22,7% en lo que va de año (+336 pb)."
+   ],
+   "contras": [
+    "Estimaciones en caída: BPA del 3T de 3,70 a 2,84 $ en una semana; Zacks la califica de «Venta fuerte».",
+    "La retribución al personal se lleva el 64% de los ingresos y el BPA del 2T (2,91 $) quedó por debajo de lo esperado.",
+    "La actividad de fondos de capital riesgo y del mercado medio sigue por debajo de su media histórica, según la propia dirección: la recuperación aún es parcial.",
+    "Boutique pura de asesoramiento: el M&A global cayó un 41% en el 3T frente al 2T y Bank of America prevé comisiones de banca de inversión ~10% menores en el 4T (Reuters, 17-dic). Es el valor del sector más expuesto a ese dato."
+   ],
+   "competencia": {
+    "posicion": "Líder entre las boutiques independientes, compitiendo con los grandes bancos por mandatos de asesoramiento.",
+    "rivales": [
+     {
+      "nombre": "Goldman Sachs",
+      "ticker": "GS",
+      "comentario": "Líder mundial en asesoramiento."
+     },
+     {
+      "nombre": "Lazard",
+      "ticker": "LAZ",
+      "comentario": "Boutique comparable."
+     },
+     {
+      "nombre": "PJT Partners",
+      "ticker": "PJT",
+      "comentario": "Especialista en reestructuraciones."
+     }
+    ]
+   },
+   "catalizadores": [
+    {
+     "evento": "Decisión de la Fed (ocurrido): mantiene los tipos en 3,75–4,00% con dos votos a favor de subir",
+     "fecha": "2026-10-28 (ocurrido)",
+     "impacto": "incierto"
+    },
+    {
+     "evento": "Reunión de la Fed (ocurrido): sube 25 pb hasta 4,00–4,25% por unanimidad (12-0) y la mediana prevé dos subidas más en 2027 (hasta ~4,6%)",
+     "fecha": "2026-12-09 (ocurrido)",
+     "impacto": "negativo"
+    },
+    {
+     "evento": "Resultados del 3T 2026 (ocurrido): ingresos récord de 1.170 M$ (+12%) y BPA ajustado de 4,28 $ frente a 2,48 $ esperado; la acción subió ~12%",
+     "fecha": "2026-10-28 (ocurrido)",
+     "impacto": "positivo"
+    },
+    {
+     "evento": "Resultados del 4T 2026",
+     "fecha": "principios de febrero 2027",
+     "impacto": "incierto"
+    }
+   ],
+   "riesgos": [
+    "Tipos altos durante más tiempo frenan las operaciones.",
+    "Que el recorte de estimaciones continúe y abarate solo en apariencia la acción.",
+    "Mercado bajista en bancos (dic-2026): ≥20% de caída desde máximos en los grandes, curva plana y desaceleración de operaciones corporativas; el consenso recorta el crecimiento del beneficio financiero 2027 al 7,5% (LSEG vía Reuters)."
+   ],
+   "valoracion": {
+    "precio": 278.85,
+    "moneda": "USD",
+    "fecha_precio": "2026-12-18",
+    "per": 16.0,
+    "ev_ebit": null,
+    "fcf_yield_pct": null,
+    "crecimiento_ventas_pct": null,
+    "margen_operativo_pct": null,
+    "deuda_neta_ebitda": null,
+    "rango_interes": {
+     "bajo": 225,
+     "alto": 245
+    },
+    "comentario": "PER a 12 meses vista de ~16,0x, reescalando por precio el ~17x que daba TIKR a 296,35 $ tras los resultados (frente a 16x de media en cinco años). Precio 278,85 $ (FMP, 18-dic), ~14% por encima del mínimo anual de 245,47 $. El rango de interés de 225–245 $ (10–11x el BPA 2027 de 22,27 $ de Zacks) sigue sin recalcular: no tengo un consenso 2027 publicado tras la sorpresa del 3T, y el frenazo del M&A apunta a recortes de estimaciones."
+   },
+   "vs_divulgadores": "No procede de un divulgador: tesis elaborada a partir del estudio sectorial de bancos de inversión, brókers y neobancos que pidió Alejandro (octubre 2026). ",
+   "que_cambiaria_mi_opinion": "Pasaría a Interesante si la acción vuelve a ~15x beneficio a 12 meses (por debajo de su media) con la cartera de mandatos en récord, o si el consenso de BPA 2027 sube lo bastante para que el precio actual sea ≤13x. La bajaría si el 4T muestra caída de ingresos de asesoramiento o si la Fed sube tipos en diciembre y frena las fusiones.",
+   "relacion_cartera": "No tienes ningún financiero: diversificaría de verdad una cartera que depende sobre todo del gasto en IA (META, GOOGL, AMZN, MSFT, ASML, AVGO, MRVL). Es la apuesta más directa a una recuperación de las fusiones.",
+   "fuentes": [
+    {
+     "canal": "Estudio sectorial (Claude)",
+     "titulo": "Bancos de inversión y brókers · octubre 2026",
+     "url": "https://claude.ai/code/artifact/e1fe2e5e-072b-4c3a-9bb4-72e41100f39b",
+     "fecha": "2026-10-18",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "Evercore",
+     "titulo": "Second Quarter 2026 Results",
+     "url": "https://investors.evercore.com/news-releases/news-release-details/evercore-reports-second-quarter-2026-results-quarterly-dividend",
+     "fecha": "2026-07-29",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "Zacks (TradingView)",
+     "titulo": "Bear of the Day: Evercore",
+     "url": "https://www.tradingview.com/news/zacks:c94417230094b:0-bear-of-the-day-evercore-evr/",
+     "fecha": "2026-10",
+     "postura_autor": "bajista"
+    },
+    {
+     "canal": "TipRanks",
+     "titulo": "Evercore forecast",
+     "url": "https://www.tipranks.com/stocks/evr/forecast",
+     "fecha": "2026-10-10",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "TIKR",
+     "titulo": "Evercore Soars 12% on Blowout Q3 Beat as Founder Says Firm Has “Never Been Stronger”",
+     "url": "https://www.tikr.com/blog/evercore-soars-12-on-blowout-q3-beat-as-founder-says-firm-has-never-been-stronger",
+     "fecha": "2026-10-28",
+     "postura_autor": "alcista"
+    },
+    {
+     "canal": "SEC (8-K)",
+     "titulo": "Evercore 3Q26 earnings release",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001360901/000162828026067716/earningsrelease3q26.htm",
+     "fecha": "2026-10-28",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "CEO Economy (Bloomberg)",
+     "titulo": "US bank stocks have their worst week since April 2025 as Goldman and Morgan Stanley drop more than 13%",
+     "url": "https://ceoeconomy.com/article/bank-stocks-worst-week-since-april-2025",
+     "fecha": "2026-11-20",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "StockAnalysis",
+     "titulo": "Fed raises rates by 0.25% to 4–4.25%, projects two more hikes in 2027",
+     "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/",
+     "fecha": "2026-12-09",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "Kitco (Reuters)",
+     "titulo": "US bank stocks endure worst rout in decades as pitfalls multiply",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-12-17/us-bank-stocks-endure-worst-rout-decades-pitfalls-multiply",
+     "fecha": "2026-12-17",
+     "postura_autor": "neutral"
+    }
+   ]
+  },
+  {
+   "sector": "finanzas",
+   "estado": "actualizada",
+   "fecha_creacion": "2026-10-18",
+   "fecha_actualizacion": "2026-12-20",
+   "historial": [
+    {
+     "fecha": "2026-10-18",
+     "cambio": "Creada a partir del estudio sectorial de bancos de inversión y brókers."
+    },
+    {
+     "fecha": "2026-10-25",
+     "cambio": "Refresco semanal: precio 93,16 → 90,58 $ (cierre 23-oct, FMP); PER sobre el BPA del 3T anualizado ~13,4x. Sin noticias propias. A un 3% del techo del rango de interés (84–88 $). Veredicto y convicción sin cambios."
+    },
+    {
+     "fecha": "2026-11-23",
+     "cambio": "Refresco: precio 90,58 → 90,16 $ (FMP, 20-nov). Octubre: 66.500 M$ de dinero nuevo (+50%) y efectivo barrido −7.000 M$ hasta 485.800 M$. A un 2–3% del rango de interés (84–88 $), PER ~13,3x. Fed: subida casi segura el 9-dic. Veredicto Vigilar y convicción 3 sin cambios."
+    },
+    {
+     "fecha": "2026-12-20",
+     "cambio": "Informe de noviembre (14-dic): dinero nuevo 74.600 M$ (+85%) y efectivo barrido +4.900 M$ hasta 490.700 M$, primera subida tras meses de salidas. Precio 90,16 → 92,78 $ (FMP, 18-dic), PER ~13,7x, ~5% por encima del rango (84–88 $). Veredicto Vigilar y convicción 3 sin cambios."
+    }
+   ],
+   "id": "schw",
+   "ticker": "SCHW",
+   "empresa": "Charles Schwab",
+   "veredicto": "Vigilar",
+   "conviccion": 3,
+   "resumen": "El mayor bróker de EE. UU. por activos: ingresos récord de 7.170 M$ (+17%) y BPA ajustado de 1,69 $ (+29%) en el 3T. El informe de noviembre (14-dic) mejora el punto débil de la tesis: el efectivo barrido de clientes vuelve a crecer (+4.900 M$ hasta 490.700 M$) y el dinero nuevo marca récord para un noviembre (74.600 M$, +85%). A 92,78 $ (18-dic, FMP) cotiza a ~13,7 veces el beneficio anualizado, ~5% por encima del rango de interés, y ha aguantado el mercado bajista de los bancos mejor que los bancos de inversión. Convicción 3/5: un mes no hace tendencia en el efectivo.",
+   "negocio": "Bróker y banco para inversores particulares y asesores independientes; algo más de la mitad del beneficio procede de intereses sobre el efectivo de clientes.",
+   "pros": [
+    "Captación neta de 190.400 M$ en el trimestre y apalancamiento operativo de unos 800 pb en 2026.",
+    "Recompras de casi 4.000 M$ en lo que va de año y previsión de ampliar el margen de intereses 25–30 pb en el 4T.",
+    "Captación récord para un mes de octubre: 66.500 M$ de dinero nuevo (+50%), 409.000 cuentas nuevas y activos de clientes de 13,27 billones $ (+12%) (informe mensual del 13-nov).",
+    "Noviembre (informe del 14-dic): 74.600 M$ de dinero nuevo (+85% interanual) y el efectivo barrido vuelve a subir (+4.900 M$ en el mes, +10.000 M$ sin ciertos créditos de posiciones cortas) hasta 490.700 M$, +15% interanual."
+   ],
+   "contras": [
+    "Los clientes mueven su efectivo a productos que les pagan más (el riesgo contrario al modelo de cuenta remunerada).",
+    "Previsión de ingresos de 2026 rebajada a la parte baja del rango.",
+    "El efectivo barrido sigue bajando (−7.000 M$ en octubre, a 485.800 M$; 8,9% de los activos de clientes) y los préstamos con margen están en récord (196.700 M$): más riesgo si la corrección se agrava."
+   ],
+   "competencia": {
+    "posicion": "Líder en EE. UU. tras absorber TD Ameritrade; compite en precio con Interactive Brokers y Robinhood.",
+    "rivales": [
+     {
+      "nombre": "Interactive Brokers",
+      "ticker": "IBKR",
+      "comentario": "Más eficiente e internacional."
+     },
+     {
+      "nombre": "Morgan Stanley",
+      "ticker": "MS",
+      "comentario": "Más centrado en asesoramiento."
+     },
+     {
+      "nombre": "Robinhood",
+      "ticker": "HOOD",
+      "comentario": "Capta al cliente joven."
+     }
+    ]
+   },
+   "catalizadores": [
+    {
+     "evento": "Decisión de la Fed (ocurrido): mantiene los tipos en 3,75–4,00% con dos votos a favor de subir",
+     "fecha": "2026-10-28 (ocurrido)",
+     "impacto": "incierto"
+    },
+    {
+     "evento": "Reunión de la Fed (ocurrido): sube 25 pb hasta 4,00–4,25% por unanimidad (12-0) y la mediana prevé dos subidas más en 2027 (hasta ~4,6%)",
+     "fecha": "2026-12-09 (ocurrido)",
+     "impacto": "negativo"
+    },
+    {
+     "evento": "Informe de actividad de noviembre (ocurrido): 74.600 M$ de dinero nuevo (+85% interanual, récord para un noviembre) y efectivo barrido +4.900 M$ en el mes hasta 490.700 M$",
+     "fecha": "2026-12-14 (ocurrido)",
+     "impacto": "positivo"
+    },
+    {
+     "evento": "Resultados del 4T 2026",
+     "fecha": "mediados de enero 2027",
+     "impacto": "incierto"
+    },
+    {
+     "evento": "Informe mensual de actividad de diciembre",
+     "fecha": "mediados de enero 2027",
+     "impacto": "incierto"
+    }
+   ],
+   "riesgos": [
+    "Bajadas de tipos o más salida de efectivo hacia fondos monetarios.",
+    "Pérdida de cuota frente a plataformas que remuneran mejor el efectivo."
+   ],
+   "valoracion": {
+    "precio": 92.78,
+    "moneda": "USD",
+    "fecha_precio": "2026-12-18",
+    "per": 13.7,
+    "ev_ebit": null,
+    "fcf_yield_pct": null,
+    "crecimiento_ventas_pct": null,
+    "margen_operativo_pct": null,
+    "deuda_neta_ebitda": null,
+    "rango_interes": {
+     "bajo": 84,
+     "alto": 88
+    },
+    "comentario": "PER sobre el BPA ajustado del 3T anualizado (1,69 × 4 = 6,76 $). Rango de interés = 12,5–13 veces ese beneficio (84–88 $). Precio 92,78 $ (FMP, 18-dic), ~5% por encima del techo. Mínimo anual 83,96 $. Las subidas de tipos favorecen su margen financiero; el riesgo de que aceleren la salida de efectivo no se ha visto en noviembre (efectivo barrido +4.900 M$). No he encontrado un consenso reciente y fiable."
+   },
+   "vs_divulgadores": "No procede de un divulgador: tesis elaborada a partir del estudio sectorial de bancos de inversión, brókers y neobancos que pidió Alejandro (octubre 2026). ",
+   "que_cambiaria_mi_opinion": "La subiría si el efectivo de clientes se estabiliza y el margen de intereses sube como promete. La bajaría si los ingresos de 2026 quedan por debajo del rango.",
+   "relacion_cartera": "No tienes ningún financiero: diversificaría de verdad una cartera que depende sobre todo del gasto en IA (META, GOOGL, AMZN, MSFT, ASML, AVGO, MRVL). Es la opción más barata entre los brókers, a cambio de menos crecimiento.",
+   "fuentes": [
+    {
+     "canal": "Estudio sectorial (Claude)",
+     "titulo": "Bancos de inversión y brókers · octubre 2026",
+     "url": "https://claude.ai/code/artifact/e1fe2e5e-072b-4c3a-9bb4-72e41100f39b",
+     "fecha": "2026-10-18",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "Investing.com",
+     "titulo": "Schwab Q3 2026 earnings call transcript",
+     "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-charles-schwab-posts-record-q3-2026-results-but-shares-fall-93CH-4952035",
+     "fecha": "2026-10-15",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "GuruFocus",
+     "titulo": "Schwab shares dip after Q3",
+     "url": "https://www.gurufocus.com/news/9125404/charles-schwab-schw-shares-dip-after-q3-earnings-beat-but-revenue-miss",
+     "fecha": "2026-10-15",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "Business Wire (Morningstar)",
+     "titulo": "Schwab Reports Monthly Activity Highlights",
+     "url": "https://www.morningstar.com/news/business-wire/20261113478235/schwab-reports-monthly-activity-highlights",
+     "fecha": "2026-11-13",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "BigGo Finance",
+     "titulo": "Fed December Rate Hike Odds Jump to 97% as Waller Floats Half-Point Move",
+     "url": "https://finance.biggo.com/news/78ad00f8-6255-4ebc-9b35-179f5a35e276",
+     "fecha": "2026-11-20",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "StockAnalysis",
+     "titulo": "Fed raises rates by 0.25% to 4–4.25%, projects two more hikes in 2027",
+     "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/",
+     "fecha": "2026-12-09",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "Schwab (nota de prensa)",
+     "titulo": "Schwab Reports Monthly Activity Highlights (noviembre 2026)",
+     "url": "https://pressroom.aboutschwab.com/news-details/2026/Schwab-Reports-Monthly-Activity-Highlights-49e298a39/default.aspx",
+     "fecha": "2026-12-14",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "Kitco (Reuters)",
+     "titulo": "US bank stocks endure worst rout in decades as pitfalls multiply",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-12-17/us-bank-stocks-endure-worst-rout-decades-pitfalls-multiply",
+     "fecha": "2026-12-17",
+     "postura_autor": "neutral"
+    }
+   ]
+  },
+  {
    "id": "aaoi",
    "ticker": "AAOI",
    "empresa": "Applied Optoelectronics",
@@ -1913,7 +2499,7 @@
    "sector": "finanzas",
    "estado": "sin_cambios",
    "fecha_creacion": "2026-10-18",
-   "fecha_actualizacion": "2026-11-23",
+   "fecha_actualizacion": "2026-12-20",
    "historial": [
     {
      "fecha": "2026-10-18",
@@ -1921,91 +2507,101 @@
     },
     {
      "fecha": "2026-11-15",
-     "cambio": "Refresco semanal: precio 179,79 → 190,65 $ (FMP, 13-nov); PER ~15,7x, por encima del rango de 160–170 $. La Fed mantuvo tipos el 28-oct (3,75–4,00%) y el mercado descuenta una subida en diciembre. Sin noticias propias. Veredicto Interesante y convicción 4 sin cambios."
+     "cambio": "Resultados del 3T (21-oct): beneficio 50,3 M€ (+29%), ligeramente por debajo del consenso; previsión 2026 confirmada, recompra de hasta 100 M€ y compras de consejeros (~2,55 M€). Precio 25,28 → 22,76 € (13-nov), dentro del rango de 21–24 €; PER ~11,6x. Veredicto Vigilar → Interesante; convicción 3 sin cambios. FMP no da datos de este valor: precio de boerse.de."
     },
     {
-     "fecha": "2026-11-23",
-     "cambio": "Refresco: precio 190,65 → 165,67 $ (FMP, 20-nov); más de -13% en la semana del 16 al 20-nov (peor semana de los bancos desde abril de 2025). Ya dentro del rango de interés (160–170 $), PER ~13,7x. Causa macro: salida de la IA, incidente de ciberseguridad en proveedores y subida de tipos de la Fed casi segura el 9-dic (96,9%). Veredicto Interesante y convicción 4 sin cambios."
+     "fecha": "2026-12-14",
+     "cambio": "Refresco: precio 22,76 → 24,74 € (Xetra, 11-dic), ligeramente por encima del rango de 21–24 €; PER ~12,7x. La recompra de hasta 100 M€ ya está en marcha (hasta mayo de 2027), lo que despeja una de las condiciones de la tesis. Exane BNP Paribas: Outperform, objetivo 39 € (3-dic). Veredicto Interesante y convicción 3 sin cambios."
+    },
+    {
+     "fecha": "2026-12-20",
+     "cambio": "Refresco: precio 24,74 → 25,14 € (Xetra, 18-dic), ~5% por encima del rango de 21–24 €; PER ~12,9x. Sin noticias nuevas de la empresa. Veredicto Interesante y convicción 3 sin cambios."
     }
    ],
-   "id": "ms",
-   "ticker": "MS",
-   "empresa": "Morgan Stanley",
+   "id": "ftk",
+   "ticker": "FTK.DE",
+   "empresa": "flatexDEGIRO",
    "veredicto": "Interesante",
-   "conviccion": 4,
-   "resumen": "El banco de inversión con el negocio más estable: la gestión de patrimonios ya pesa casi la mitad de los ingresos y captó un récord de 232.000 M$ de dinero nuevo en el 3T, con una rentabilidad sobre capital tangible del 22,6%. En la semana del 16 al 20-nov cayó más de un 13% (Bloomberg) y a 165,67 $ (20-nov, FMP) cotiza a ~13,7 veces el beneficio anualizado, dentro del rango de interés de 160–170 $. La caída se debe a la macro (salida de la IA y subida de tipos casi segura en diciembre), no a una noticia propia. Convicción 4/5: precio de interés alcanzado; el riesgo es que la desaceleración de los mercados reduzca el trading y las operaciones.",
-   "negocio": "Tres negocios: gestión de patrimonios (9.100 M$ de ingresos en el 3T, margen del 30,4%), banca institucional (asesoramiento, emisiones, trading; 10.000 M$) y gestión de activos (1.500 M$). Los activos de clientes suman 10,5 billones de dólares.",
+   "conviccion": 3,
+   "resumen": "El mayor bróker online europeo confirmó en el 3T su previsión de 200–230 M€ de beneficio para 2026, tiene en marcha una recompra de hasta 100 M€ (hasta mayo de 2027) y sus consejeros compraron ~2,55 M€ en acciones en octubre. La acción ha rebotado a 24,74 € (Xetra, 11-dic), ~12,7 veces el beneficio previsto y ya ligeramente por encima del rango de interés (21–24 €). Exane BNP Paribas la cubre con Outperform y objetivo de 39 € (3-dic). Lo que frena: comisiones que crecen poco (+6%) y captación lenta. Convicción 3/5; se mantiene en Interesante, aunque el margen de seguridad por precio se ha estrechado.",
+   "negocio": "Bróker online en Europa (DEGIRO y flatex): comisiones por operación (102 M€ en el 2T), intereses sobre el efectivo y depósitos para terceros (11.000–12.000 M€).",
    "pros": [
-    "Resultados del 3T 2026 por encima del consenso: ingresos de 20.340 M$ y BPA de 3,03 $; ROTCE del 22,6%, quinto trimestre seguido por encima del 20%.",
-    "Gestión de patrimonios récord: 232.000 M$ de captación neta en el trimestre y ~500.000 M$ en el año; ingresos recurrentes que suavizan los ciclos.",
-    "Capital holgado: CET1 del 14,9% con ~300 pb de exceso; recompras de 1.500 M$ en el trimestre."
+    "Beneficio neto del 1S de 115 M€ (+41%) y más de 100.000 M€ en custodia.",
+    "Valoración baja: ~12–13,5x el beneficio de 2026 frente a ~33x de Interactive Brokers.",
+    "Catalizadores propios: reforma de pensiones alemana (enero 2027) e integración de DEGIRO (final de 2027).",
+    "3T: previsión anual confirmada, recompra de hasta 100 M€ y compras de consejeros por ~2,55 M€ a 25,3–25,8 €, por encima del precio actual (Goldesel, 21-oct).",
+    "La recompra de hasta 100 M€ ya está en marcha (plazo hasta finales de mayo de 2027) y Exane BNP Paribas inicia/mantiene Outperform con objetivo de 39 € (3-dic)."
    ],
    "contras": [
-    "La renta variable (+41%) vive un pico difícil de repetir; la banca de inversión solo creció un 2%.",
-    "El margen de intereses de patrimonios baja ligeramente y los analistas están recortando objetivos (consenso de 224,75 $ a 215,67 $ en un mes).",
-    "Alta beta a los mercados: cayó más de un 13% en una semana (16–20 nov) con la venta de la IA, más que JPMorgan, porque una parte importante del beneficio depende del trading y la banca de inversión."
+    "Crisis de gobierno corporativo: dimisión del presidente del consejo por desacuerdos estratégicos (10-sep, −7,9%).",
+    "Captación más lenta (altas brutas del 2T −13%) frente a neobrókers que remuneran el efectivo; Deutsche Bank la rebaja a Mantener con objetivo de 31 €.",
+    "El 3T quedó algo por debajo del consenso (ingresos 150,3 M€ frente a 154,5 M€; beneficio 50,3 M€ frente a 51,6 M€) y el crecimiento depende cada vez más de los intereses (+33%) que de las comisiones (+6%)."
    ],
    "competencia": {
-    "posicion": "Líder mundial en gestión de patrimonios por asesor, por delante de Goldman en estabilidad de ingresos. En banca de inversión compite con Goldman y JPMorgan.",
+    "posicion": "Líder por volumen en Europa, pero pierde atractivo frente a Trade Republic y Scalable en el cliente joven que busca cuenta remunerada.",
     "rivales": [
      {
-      "nombre": "Goldman Sachs",
-      "ticker": "GS",
-      "comentario": "Más dependiente del trading y la banca de inversión."
+      "nombre": "Trade Republic",
+      "ticker": "(privada)",
+      "comentario": "10 millones de clientes y efectivo remunerado al tipo del BCE."
      },
      {
-      "nombre": "JPMorgan",
-      "ticker": "JPM",
-      "comentario": "Más diversificado, con banca comercial y de consumo."
+      "nombre": "Interactive Brokers",
+      "ticker": "IBKR",
+      "comentario": "Rival en el inversor activo europeo."
      },
      {
-      "nombre": "Charles Schwab",
-      "ticker": "SCHW",
-      "comentario": "Rival en patrimonios de clientes autónomos; más barato pero con más riesgo de margen."
+      "nombre": "eToro",
+      "ticker": "ETOR",
+      "comentario": "Más centrado en cripto y social trading."
      }
     ]
    },
    "catalizadores": [
     {
-     "evento": "Decisión de la Fed (ocurrido): mantiene los tipos en 3,75–4,00% con dos votos a favor de subir",
-     "fecha": "2026-10-28 (ocurrido)",
+     "evento": "Resultados del 3T 2026 (ocurrido): beneficio de 50,3 M€ (+29%) y ingresos de 150,3 M€ (+14%), algo por debajo del consenso; previsión anual confirmada y recompra de hasta 100 M€",
+     "fecha": "2026-10-21 (ocurrido)",
+     "impacto": "positivo"
+    },
+    {
+     "evento": "Reforma de pensiones en Alemania",
+     "fecha": "enero 2027",
+     "impacto": "positivo"
+    },
+    {
+     "evento": "Nuevos objetivos a medio plazo (los de 2027 ya están superados)",
+     "fecha": "2027-02-24",
      "impacto": "incierto"
     },
     {
-     "evento": "Reunión de la Fed (ocurrido): sube 25 pb hasta 4,00–4,25% por unanimidad (12-0) y la mediana prevé dos subidas más en 2027 (hasta ~4,6%)",
-     "fecha": "2026-12-09 (ocurrido)",
-     "impacto": "negativo"
-    },
-    {
-     "evento": "Resultados del 4T 2026",
-     "fecha": "mediados de enero 2027",
-     "impacto": "incierto"
+     "evento": "Recompra de hasta 100 M€ en marcha (~3,7% de la capitalización), con plazo hasta finales de mayo de 2027",
+     "fecha": "en curso hasta 2027-05",
+     "impacto": "positivo"
     }
    ],
    "riesgos": [
-    "Corrección de mercado: reduce comisiones sobre activos y trading a la vez.",
-    "Normalización del trading de renta variable tras un trimestre récord.",
-    "Mayor supervisión y presión regulatoria tras la victoria demócrata en ambas cámaras del Congreso (3-nov)."
+    "Que el desacuerdo en el consejo esconda un cambio de estrategia o problemas no conocidos.",
+    "Bajadas de tipos del BCE (un tercio de los ingresos son intereses)."
    ],
    "valoracion": {
-    "precio": 165.67,
-    "moneda": "USD",
-    "fecha_precio": "2026-11-20",
-    "per": 13.7,
+    "precio": 25.14,
+    "moneda": "EUR",
+    "fecha_precio": "2026-12-18",
+    "per": 12.9,
     "ev_ebit": null,
     "fcf_yield_pct": null,
-    "crecimiento_ventas_pct": null,
+    "crecimiento_ventas_pct": 26.0,
     "margen_operativo_pct": null,
     "deuda_neta_ebitda": null,
     "rango_interes": {
-     "bajo": 160,
-     "alto": 170
+     "bajo": 21,
+     "alto": 24
     },
-    "comentario": "PER sobre el BPA del 3T anualizado (3,03 × 4 = 12,12 $). Rango de interés = 13–14 veces ese beneficio (160–170 $): el precio de 165,67 $ (FMP, 20-nov) está dentro. Mínimo anual 152,8 $. Consenso 215,67 $ (Mantener, 27 analistas, dato de octubre). Si la volatilidad reduce el trading del 4T, el BPA anualizado del 3T sobrestimará el beneficio normal."
+    "comentario": "Precio 25,14 € (cierre de Xetra, 18-dic, aktiencheck). Capitalización ~2.765 M€ (110 M de acciones) sobre un beneficio previsto de 200–230 M€: ~12,9x en el punto medio. Rango de interés = 10,5–12 veces (21–24 €): el precio está un ~5% por encima del techo. Mínimo del año 21,38 € (18-nov); −32,7% en el año a 11-dic. Objetivo medio de 12 analistas: 39,96 € (Yahoo Finance vía aktiencheck; mínimo 25,50 €, máximo 50 €). La recompra de hasta 100 M€ corre hasta finales de mayo de 2027. FMP no da datos de este valor (el ticker FTK en FMP es otra empresa)."
    },
-   "vs_divulgadores": "No procede de un divulgador: tesis elaborada a partir del estudio sectorial de bancos de inversión, brókers y neobancos que pidió Alejandro (octubre 2026). ",
-   "que_cambiaria_mi_opinion": "La bajaría si la captación neta de patrimonios cae por debajo de 100.000 M$ por trimestre o si el ROTCE baja del 18%. La subiría a la zona de 160–170 $ sin deterioro del negocio.",
-   "relacion_cartera": "No tienes ningún financiero: diversificaría de verdad una cartera que depende sobre todo del gasto en IA (META, GOOGL, AMZN, MSFT, ASML, AVGO, MRVL). Es la candidata más defensiva del sector.",
+   "vs_divulgadores": "No procede de un divulgador: tesis elaborada a partir del estudio sectorial de bancos de inversión, brókers y neobancos que pidió Alejandro (octubre 2026).  Actualización 15-nov: análisis como Aktienwelt360 la ven «demasiado barata» a 24 €, pero ese medio declara que recomienda la acción; las cifras de distintas fuentes sobre el 3T no coinciden del todo (crecimiento interanual frente a trimestral), así que me quedo con las de la previsión confirmada.",
+   "que_cambiaria_mi_opinion": "La bajaría a Vigilar si el 4T pone en riesgo el suelo de 200 M€ (necesita ~35 M€ de beneficio en el trimestre), si la recompra no arranca o si la captación neta trimestral baja de 1.000 M€. La subiría si los objetivos de febrero de 2027 implican crecimiento de comisiones de doble dígito.",
+   "relacion_cartera": "No tienes ningún financiero: diversificaría de verdad una cartera que depende sobre todo del gasto en IA (META, GOOGL, AMZN, MSFT, ASML, AVGO, MRVL). Al ser cliente de DEGIRO, conoces el producto desde dentro.",
    "fuentes": [
     {
      "canal": "Estudio sectorial (Claude)",
@@ -2016,51 +2612,219 @@
     },
     {
      "canal": "Investing.com",
-     "titulo": "Morgan Stanley Q3 2026 earnings call transcript",
-     "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-morgan-stanley-beats-q3-2026-estimates-shares-fall-93CH-4949662",
-     "fecha": "2026-10-14",
+     "titulo": "flatexDEGIRO Q2 2026 earnings call transcript",
+     "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-flatexdegiro-lifts-outlook-after-strong-q2-2026-93CH-4807923",
+     "fecha": "2026-07",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "wallstreet-online",
+     "titulo": "Deutsche Bank senkt Kursziel um ein Drittel",
+     "url": "https://www.wallstreet-online.de/nachricht/21527650-flatexdegiro-deutsche-bank-kursziel-drittel",
+     "fecha": "2026-10-15",
+     "postura_autor": "bajista"
+    },
+    {
+     "canal": "ms-aktuell",
+     "titulo": "Warum die Aktie fast 8 Prozent verlor",
+     "url": "https://ms-aktuell.de/welt/flatexdegiro-aktie-12-09-2026/",
+     "fecha": "2026-09-12",
+     "postura_autor": "bajista"
+    },
+    {
+     "canal": "Goldesel",
+     "titulo": "flatexDEGIRO Aktie: Q3 verfehlt Erwartungen, Ausblick bestätigt, Aktienrückkauf geplant",
+     "url": "https://goldesel.de/aktien/news/flatexdegiro-aktie-q3-verfehlt-erwartungen-ausblick-bestatigt-aktienruckkauf-geplant",
+     "fecha": "2026-10-21",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "Aktienwelt360",
+     "titulo": "Analyse: Darum ist die Flatex-Aktie bei 24 Euro zu günstig",
+     "url": "https://www.aktienwelt360.de/2026/10/29/analyse-darum-ist-die-flatex-aktie-bei-24-euro-zu-guenstig/",
+     "fecha": "2026-10-29",
+     "postura_autor": "alcista"
+    },
+    {
+     "canal": "boerse.de",
+     "titulo": "Flatexdegiro-Aktie (cotización)",
+     "url": "https://www.boerse.de/aktien/Flatexdegiro-Aktie/DE000FTG1111",
+     "fecha": "2026-11-13",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "aktiencheck",
+     "titulo": "flatexDEGIRO-Aktie: MDAX-Verlierer des Tages (11.12.2026)",
+     "url": "https://aktiencheck.de/artikel/flatexdegiro-aktie-mdax-verlierer-des-tages-2026-12-11",
+     "fecha": "2026-12-11",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "aktiencheck",
+     "titulo": "flatexDEGIRO Aktie: Der Gewinn steigt um ein Drittel, der Kurs fällt um ein Drittel",
+     "url": "https://aktiencheck.de/artikel/flatexdegiro-aktie-gewinn-plus-kurs-minus-bewertung-2026-12-13",
+     "fecha": "2026-12-13",
+     "postura_autor": "neutral"
+    }
+   ]
+  },
+  {
+   "sector": "finanzas",
+   "estado": "sin_cambios",
+   "fecha_creacion": "2026-10-18",
+   "fecha_actualizacion": "2026-12-20",
+   "historial": [
+    {
+     "fecha": "2026-10-18",
+     "cambio": "Creada a partir del estudio sectorial de bancos de inversión y brókers."
+    },
+    {
+     "fecha": "2026-11-15",
+     "cambio": "Resultados del 3T (12-nov): beneficio récord de 1.091,6 M$, ROE 32%, 142,6 M de clientes; morosidad de 90+ días del 6,9% al 7,3% (umbral de alerta: 7,5%). Precio 14,56 → 13,22 $ (FMP, 13-nov) tras caer a 11,83 $ y rebotar un 11,7% con los resultados; PER ~14,6x. Veredicto Interesante y convicción 3 sin cambios."
+    },
+    {
+     "fecha": "2026-12-14",
+     "cambio": "Día del inversor (8-dic): objetivos 2031 (ROE > 40%) y recompra de hasta 2.000 M$ (~3,2% de la capitalización). La acción subió un 8,5% el 9-dic. Precio 13,22 → 12,62 $ (FMP, 11-dic), dentro del rango de 12–13,2 $; PER ~14x. Morosidad sin datos nuevos. Veredicto Interesante y convicción 3 sin cambios."
+    },
+    {
+     "fecha": "2026-12-20",
+     "cambio": "Refresco: precio 12,62 → 12,76 $ (FMP, 18-dic), dentro del rango de 12–13,2 $; PER ~14,1x. Sin noticias relevantes desde el día del inversor. Veredicto Interesante y convicción 3 sin cambios."
+    }
+   ],
+   "id": "nu",
+   "ticker": "NU",
+   "empresa": "Nu Holdings (Nubank)",
+   "veredicto": "Interesante",
+   "conviccion": 3,
+   "resumen": "El neobanco más rentable de la región (beneficio récord de 1.091,6 M$ en el 3T, ROE del 32%, 142,6 millones de clientes) presentó en su día del inversor (8-dic) objetivos ambiciosos para 2031 —ROE por encima del 40%— y duplicó la recompra hasta 2.000 M$ (~3,2% de su valor en bolsa) tras agotar la anterior de 1.000 M$. La acción subió un 8,5% el 9-dic y está en 12,62 $ (11-dic, FMP), ~14 veces el beneficio anualizado y dentro del rango de interés. Lo que preocupa sigue igual: morosidad de 90+ días del 7,3% y coste del crédito casi al doble que hace un año. Convicción 3/5.",
+   "negocio": "Banco digital en Brasil, México y Colombia: tarjetas de crédito, préstamos personales, cuenta remunerada, inversión y seguros, con un coste de servicio de 1 $ al mes por cliente activo.",
+   "pros": [
+    "Rentabilidad excepcional para un banco: ROE del 33% y beneficio +49% interanual.",
+    "Captación barata y masiva: ~4 millones de clientes nuevos al trimestre; depósitos de 45.300 M$ a un coste del 88% del interbancario.",
+    "Licencia bancaria en México aprobada (16 millones de clientes) y Colombia por encima de lo esperado.",
+    "3T 2026: beneficio récord de 1.091,6 M$ (+31% a tipo de cambio neutro), ROE del 32%, eficiencia del 19,3% y cartera de crédito de 41.600 M$ (+33%) (6-K, 12-nov).",
+    "Recompra de hasta 2.000 M$ hasta final de 2027 (la anterior de 1.000 M$ se agotó) y objetivos 2031 de ROE > 40% y eficiencia del 15% (día del inversor, 8-dic)."
+   ],
+   "contras": [
+    "Morosidad de más de 90 días subiendo (6,9%, +35 pb) por la expansión hacia más riesgo.",
+    "Concentración en Brasil, con su riesgo macro y de divisa; parte del margen reciente viene del programa público Desenrola.",
+    "La morosidad de 90+ días sube del 6,9% al 7,3% y la de 15–90 días al 4,9%; el margen ajustado por riesgo baja del 12,4% al 12,1%: el crecimiento del crédito empieza a costar.",
+    "Los objetivos de 2031 son de la propia empresa y a cinco años; mientras, el coste del crédito subió a 1.790 M$ en el 3T desde 1.040 M$ y BofA (Infraponderar, objetivo 11 $) sigue escéptico."
+   ],
+   "competencia": {
+    "posicion": "Líder digital en Latinoamérica, con más clientes que cualquier banco tradicional brasileño en la parte minorista y costes muy inferiores.",
+    "rivales": [
+     {
+      "nombre": "Itaú Unibanco",
+      "ticker": "ITUB",
+      "comentario": "Mayor banco privado de Brasil."
+     },
+     {
+      "nombre": "MercadoLibre (Mercado Pago)",
+      "ticker": "MELI",
+      "comentario": "Rival en pagos y crédito digital."
+     },
+     {
+      "nombre": "Inter&Co",
+      "ticker": "INTR",
+      "comentario": "Neobanco brasileño más pequeño."
+     }
+    ]
+   },
+   "catalizadores": [
+    {
+     "evento": "Resultados del 3T 2026 (ocurrido): beneficio récord de 1.091,6 M$ y ROE del 32%, pero morosidad de 90+ días al 7,3%; la acción subió un 11,7% el 13-nov",
+     "fecha": "2026-11-12 (ocurrido)",
+     "impacto": "positivo"
+    },
+    {
+     "evento": "Día del inversor (ocurrido): objetivos para 2031 (ROE > 40%, ingreso mensual por cliente activo de 30 $, margen de intereses ajustado por riesgo del 12%, ratio de eficiencia del 15%) y nueva recompra de hasta 2.000 M$ hasta final de 2027",
+     "fecha": "2026-12-08 (ocurrido)",
+     "impacto": "positivo"
+    },
+    {
+     "evento": "Pleno funcionamiento bancario en México",
+     "fecha": "2026-2027",
+     "impacto": "positivo"
+    },
+    {
+     "evento": "Nu US (lanzado el 10-sep, en los 50 estados) y Nu Global (15-oct, 37 países): coste de hasta 100 pb de eficiencia en 2026 y 2027",
+     "fecha": "2026-2027",
+     "impacto": "incierto"
+    }
+   ],
+   "riesgos": [
+    "Deterioro del crédito si se frena la economía brasileña.",
+    "Depreciación del real frente al dólar.",
+    "Expansión a EE. UU. que consuma capital sin retorno."
+   ],
+   "valoracion": {
+    "precio": 12.76,
+    "moneda": "USD",
+    "fecha_precio": "2026-12-18",
+    "per": 14.1,
+    "ev_ebit": null,
+    "fcf_yield_pct": null,
+    "crecimiento_ventas_pct": 37.0,
+    "margen_operativo_pct": null,
+    "deuda_neta_ebitda": null,
+    "rango_interes": {
+     "bajo": 12,
+     "alto": 13.2
+    },
+    "comentario": "PER sobre el beneficio del 3T anualizado (1.091,6 × 4 ≈ 4.366 M$) con una capitalización de 61.740 M$ (FMP, 18-dic). Rango de interés = 13,5–15 veces el beneficio anualizado del 2T (12–13,2 $): el precio está dentro. La recompra de hasta 2.000 M$ (9-dic-2026 a 31-dic-2027) equivale a ~3,2% de la capitalización. Consenso de objetivos 17,19 $ (247 Wall St.), pero BofA mantiene Infraponderar con objetivo de 11 $ y Susquehanna recorta a 13 $."
+   },
+   "vs_divulgadores": "No procede de un divulgador: tesis elaborada a partir del estudio sectorial de bancos de inversión, brókers y neobancos que pidió Alejandro (octubre 2026). ",
+   "que_cambiaria_mi_opinion": "La subiría si la morosidad de 90+ días vuelve por debajo del 7% manteniendo el crecimiento del crédito por encima del 25%, o si el precio baja a 12 $ sin deterioro. La bajaría si la morosidad de 90+ días supera el 7,5% (ya está en 7,3%) o si el ROE cae del 25%.",
+   "relacion_cartera": "No tienes ningún financiero: diversificaría de verdad una cartera que depende sobre todo del gasto en IA (META, GOOGL, AMZN, MSFT, ASML, AVGO, MRVL). Además añadiría exposición a mercados emergentes, que hoy no tienes.",
+   "fuentes": [
+    {
+     "canal": "Estudio sectorial (Claude)",
+     "titulo": "Bancos de inversión y brókers · octubre 2026",
+     "url": "https://claude.ai/code/artifact/e1fe2e5e-072b-4c3a-9bb4-72e41100f39b",
+     "fecha": "2026-10-18",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "Stock Titan",
+     "titulo": "Nu Holdings Q2 2026 6-K",
+     "url": "https://www.stocktitan.net/sec-filings/NU/6-k-nu-holdings-ltd-current-report-foreign-issuer-b2dec17c9f33.html",
+     "fecha": "2026-08-13",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "Yahoo Finance (GuruFocus)",
+     "titulo": "Nu Holdings Q2 2026 Earnings Call Highlights",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nu-holdings-ltd-nu-q2-030318954.html",
+     "fecha": "2026-08",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "TipRanks",
+     "titulo": "Nu Holdings forecast",
+     "url": "https://www.tipranks.com/stocks/NU/forecast",
+     "fecha": "2026-10-18",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "SEC (6-K)",
+     "titulo": "Nu Holdings 3Q26 earnings release",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001691493/000129281426005273/nupr3q26_6k.htm",
+     "fecha": "2026-11-12",
      "postura_autor": "neutral"
     },
     {
      "canal": "MarketBeat",
-     "titulo": "Morgan Stanley price target consensus",
-     "url": "https://www.marketbeat.com/stocks/NYSE/MS/price-target/",
-     "fecha": "2026-10-15",
+     "titulo": "NU Q3 2026 Earnings Results & Call Transcript",
+     "url": "https://www.marketbeat.com/earnings/reports/2026-11-12-nu-holdings-ltd-stock/",
+     "fecha": "2026-11-12",
      "postura_autor": "neutral"
     },
     {
-     "canal": "StockAnalysis",
-     "titulo": "Fed holds rates steady at 3.75% to 4.00% in a 10-2 vote",
-     "url": "https://stockanalysis.com/news/fed-holds-rates-steady-oct-2026/",
-     "fecha": "2026-10-28",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "CEO Economy (Bloomberg)",
-     "titulo": "US bank stocks have their worst week since April 2025 as Goldman and Morgan Stanley drop more than 13%",
-     "url": "https://ceoeconomy.com/article/bank-stocks-worst-week-since-april-2025",
-     "fecha": "2026-11-20",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "Briefs",
-     "titulo": "Big U.S. Bank Stocks Slide After Cyberattack Fears and AI Trade Reversal",
-     "url": "https://www.briefs.co/news/big-u-s-bank-stocks-slide-after-cyberattack-fears-and-ai-tra/",
-     "fecha": "2026-11-20",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "BigGo Finance",
-     "titulo": "Fed December Rate Hike Odds Jump to 97% as Waller Floats Half-Point Move",
-     "url": "https://finance.biggo.com/news/78ad00f8-6255-4ebc-9b35-179f5a35e276",
-     "fecha": "2026-11-20",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "StockAnalysis",
-     "titulo": "Fed raises rates by 0.25% to 4–4.25%, projects two more hikes in 2027",
-     "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/",
-     "fecha": "2026-12-09",
+     "canal": "247 Wall St.",
+     "titulo": "Nubank Stock Jumps 8.5% on a $2 Billion Buyback",
+     "url": "https://247wallst.com/investing/2026/12/10/nubank-stock-jumps-8-5-on-a-2-billion-buyback/",
+     "fecha": "2026-12-10",
      "postura_autor": "neutral"
     }
    ]
@@ -2069,333 +2833,7 @@
    "sector": "finanzas",
    "estado": "sin_cambios",
    "fecha_creacion": "2026-10-18",
-   "fecha_actualizacion": "2026-11-23",
-   "historial": [
-    {
-     "fecha": "2026-10-18",
-     "cambio": "Creada a partir del estudio sectorial de bancos de inversión y brókers."
-    },
-    {
-     "fecha": "2026-11-15",
-     "cambio": "Refresco semanal: precio 334,37 → 346,19 $ (FMP, 13-nov); PER ~14,3x sobre 2026e. Fed sin cambios el 28-oct y riesgo regulatorio algo mayor tras las elecciones (tope a los tipos de tarjetas). Veredicto Interesante y convicción 4 sin cambios."
-    },
-    {
-     "fecha": "2026-11-23",
-     "cambio": "Refresco: precio 346,19 → 310,53 $ (FMP, 20-nov); ya dentro del rango de interés (300–315 $), PER ~12,9x sobre 2026e. Semana del 16 al 20-nov: índice KBW -9,5% por la salida de la IA, incidente de ciberseguridad en proveedores comunicado por JPMorgan el 19-nov y subida de tipos casi segura el 9-dic. Veredicto Interesante y convicción 4 sin cambios."
-    }
-   ],
-   "id": "jpm",
-   "ticker": "JPM",
-   "empresa": "JPMorgan Chase",
-   "veredicto": "Interesante",
-   "conviccion": 4,
-   "resumen": "El banco más grande y diversificado de EE. UU. y líder mundial en comisiones de banca de inversión, con beneficio récord de 15.300 M$ en el 3T y ROTCE del 20%. Tras la peor semana del sector desde abril de 2025, a 310,5 $ (20-nov, FMP) cotiza a ~12,9 veces el beneficio de 2026, dentro del rango de interés de 300–315 $. El 19-nov comunicó un incidente en proveedores con acceso a datos de marketing (posibles nombres y correos de clientes), sin afectar a sus sistemas según la entidad. Convicción 4/5: la forma más defensiva de entrar en el sector, ahora a precio de interés.",
-   "negocio": "Banca de consumo (21.200 M$ de ingresos en el 3T), banca corporativa y de inversión (22.700 M$) y gestión de patrimonios (6.900 M$). Ingresos totales de unos 50.900 M$ trimestrales.",
-   "pros": [
-    "Diversificación única: si se frena la banca de inversión, el margen de intereses y el consumo sostienen el beneficio.",
-    "Banca de inversión +14% y renta variable +49% en el 3T; captación de 51.000 M$ en gestión de activos.",
-    "Unos 30.000 M$ de capital sobrante según Dimon; previsión de margen de intereses sin mercados de ~107.000 M$ en 2027."
-   ],
-   "contras": [
-    "Gastos +12% interanual y provisiones de 2.700 M$: la morosidad sube.",
-    "Ha reducido mucho las recompras para priorizar crecimiento; BPA por debajo del consenso en el 3T.",
-    "Incidente de ciberseguridad en proveedores (19-nov): acceso a datos de marketing con posibles nombres y correos de clientes; JPMorgan dice que sus sistemas no se vieron afectados, pero añade riesgo reputacional y regulatorio."
-   ],
-   "competencia": {
-    "posicion": "Referencia del sector por escala y rentabilidad sostenida (objetivo del 17% de ROTCE a lo largo del ciclo, hoy en el 20%).",
-    "rivales": [
-     {
-      "nombre": "Bank of America",
-      "ticker": "BAC",
-      "comentario": "Más sensible a tipos; falló previsiones este trimestre."
-     },
-     {
-      "nombre": "Morgan Stanley",
-      "ticker": "MS",
-      "comentario": "Más rentable sobre capital, menos diversificado."
-     },
-     {
-      "nombre": "Goldman Sachs",
-      "ticker": "GS",
-      "comentario": "Más puro en banca de inversión y trading."
-     }
-    ]
-   },
-   "catalizadores": [
-    {
-     "evento": "Decisión de la Fed (ocurrido): mantiene los tipos en 3,75–4,00% con dos votos a favor de subir",
-     "fecha": "2026-10-28 (ocurrido)",
-     "impacto": "incierto"
-    },
-    {
-     "evento": "Reunión de la Fed (ocurrido): sube 25 pb hasta 4,00–4,25% por unanimidad (12-0) y la mediana prevé dos subidas más en 2027 (hasta ~4,6%)",
-     "fecha": "2026-12-09 (ocurrido)",
-     "impacto": "negativo"
-    },
-    {
-     "evento": "Resultados del 4T 2026 y guía de 2027",
-     "fecha": "mediados de enero 2027",
-     "impacto": "incierto"
-    }
-   ],
-   "riesgos": [
-    "Aumento de la morosidad en tarjetas (previsión de ~3,2% de fallidos en 2027).",
-    "Sucesión de Jamie Dimon a medio plazo.",
-    "Congreso demócrata desde 2027: más supervisión y riesgo de reabrir el límite al tipo de interés de las tarjetas, del que también hablan los republicanos populistas (American Banker)."
-   ],
-   "valoracion": {
-    "precio": 310.53,
-    "moneda": "USD",
-    "fecha_precio": "2026-11-20",
-    "per": 12.9,
-    "ev_ebit": null,
-    "fcf_yield_pct": null,
-    "crecimiento_ventas_pct": null,
-    "margen_operativo_pct": null,
-    "deuda_neta_ebitda": null,
-    "rango_interes": {
-     "bajo": 300,
-     "alto": 315
-    },
-    "comentario": "PER sobre el BPA estimado de 2026 (24,13 $). Rango de interés = 12,5–13 veces ese beneficio (300–315 $): el precio de 310,53 $ (FMP, 20-nov) está dentro. Rango anual 279,1–366,5 $. Consenso 363–372 $ según la fuente (octubre)."
-   },
-   "vs_divulgadores": "No procede de un divulgador: tesis elaborada a partir del estudio sectorial de bancos de inversión, brókers y neobancos que pidió Alejandro (octubre 2026). ",
-   "que_cambiaria_mi_opinion": "La bajaría si las provisiones de crédito superan los 3.500 M$ trimestrales o el ROTCE cae del 17%. Entraría con más convicción en 300–315 $.",
-   "relacion_cartera": "No tienes ningún financiero: diversificaría de verdad una cartera que depende sobre todo del gasto en IA (META, GOOGL, AMZN, MSFT, ASML, AVGO, MRVL). Aporta además exposición al consumo y a la banca comercial estadounidense.",
-   "fuentes": [
-    {
-     "canal": "Estudio sectorial (Claude)",
-     "titulo": "Bancos de inversión y brókers · octubre 2026",
-     "url": "https://claude.ai/code/artifact/e1fe2e5e-072b-4c3a-9bb4-72e41100f39b",
-     "fecha": "2026-10-18",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "Investing.com",
-     "titulo": "JPMorgan Q3 2026 earnings call transcript",
-     "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-jpmorgan-chase-misses-q3-2026-forecasts-as-profits-stay-strong-93CH-4946956",
-     "fecha": "2026-10-13",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "Beinsure",
-     "titulo": "JPMorgan Chase stock forecast after earnings miss",
-     "url": "https://beinsure.com/news/jpmorgan-chase-stock-forecast-earnings-miss/",
-     "fecha": "2026-10-13",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "StockAnalysis",
-     "titulo": "Fed holds rates steady at 3.75% to 4.00% in a 10-2 vote",
-     "url": "https://stockanalysis.com/news/fed-holds-rates-steady-oct-2026/",
-     "fecha": "2026-10-28",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "American Banker",
-     "titulo": "What last night's Democratic sweep means for banks",
-     "url": "https://www.americanbanker.com/news/what-last-nights-democratic-sweep-means-for-banks",
-     "fecha": "2026-11",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "CEO Economy (Bloomberg)",
-     "titulo": "US bank stocks have their worst week since April 2025 as Goldman and Morgan Stanley drop more than 13%",
-     "url": "https://ceoeconomy.com/article/bank-stocks-worst-week-since-april-2025",
-     "fecha": "2026-11-20",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "Briefs",
-     "titulo": "Big U.S. Bank Stocks Slide After Cyberattack Fears and AI Trade Reversal",
-     "url": "https://www.briefs.co/news/big-u-s-bank-stocks-slide-after-cyberattack-fears-and-ai-tra/",
-     "fecha": "2026-11-20",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "BigGo Finance",
-     "titulo": "Fed December Rate Hike Odds Jump to 97% as Waller Floats Half-Point Move",
-     "url": "https://finance.biggo.com/news/78ad00f8-6255-4ebc-9b35-179f5a35e276",
-     "fecha": "2026-11-20",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "StockAnalysis",
-     "titulo": "Fed raises rates by 0.25% to 4–4.25%, projects two more hikes in 2027",
-     "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/",
-     "fecha": "2026-12-09",
-     "postura_autor": "neutral"
-    }
-   ]
-  },
-  {
-   "sector": "finanzas",
-   "estado": "sin_cambios",
-   "fecha_creacion": "2026-10-18",
-   "fecha_actualizacion": "2026-11-23",
-   "historial": [
-    {
-     "fecha": "2026-10-18",
-     "cambio": "Creada a partir del estudio sectorial de bancos de inversión y brókers."
-    },
-    {
-     "fecha": "2026-11-15",
-     "cambio": "Refresco semanal: precio 882,15 → 916,56 $ (FMP, 13-nov); ~2,46x valor contable, lejos del rango de 750–800 $. Fed sin cambios el 28-oct. Sin noticias propias. Veredicto Vigilar y convicción 3 sin cambios."
-    },
-    {
-     "fecha": "2026-11-23",
-     "cambio": "Refresco: precio 916,56 → 790,69 $ (FMP, 20-nov); peor semana desde marzo de 2020 (más de -13%). Entra en el rango de interés (750–800 $, ~2,12x valor contable). Causa macro: salida de la IA, ciberincidente en proveedores del sector y subida de tipos casi segura el 9-dic. Veredicto Vigilar → Interesante; convicción 3 sin cambios porque el beneficio del 3T está inflado por el trading."
-    }
-   ],
-   "id": "gs",
-   "ticker": "GS",
-   "empresa": "Goldman Sachs",
-   "veredicto": "Interesante",
-   "conviccion": 3,
-   "resumen": "Segundo mejor trimestre de su historia en el 3T (18.680 M$ de ingresos, +23%, BPA de 17,01 $), pero la acción ha tenido su peor semana desde marzo de 2020 (más de -13%) y a 790,7 $ (20-nov, FMP) cotiza a ~2,12 veces el valor contable, dentro del rango de interés de 750–800 $ que fijaba la tesis. La caída es macro (salida de la IA y tipos), pero toca de lleno a su negocio: el trading y las operaciones corporativas son lo primero que se resiente si el mercado entra en corrección. Veredicto Vigilar → Interesante, convicción 3/5: el precio ya pide poco, pero el beneficio del 3T no es repetible.",
-   "negocio": "Banca de inversión (3.224 M$ de comisiones en el 3T), mercados (renta variable 6.441 M$, renta fija 3.471 M$) y gestión de activos y patrimonios (5.051 M$, 4,1 billones supervisados).",
-   "pros": [
-    "Asesoramiento récord (1.654 M$, +18%) y salidas a bolsa y ampliaciones +43%.",
-    "Gestión de activos y patrimonios creciendo un 14% con comisiones récord: más ingresos recurrentes.",
-    "Dividendo +25% (5 $ por trimestre) y recompras de 3.000 M$."
-   ],
-   "contras": [
-    "Cartera de operaciones pendientes por debajo de junio y de finales de 2025; las fusiones mundiales cayeron un 41% trimestral.",
-    "CET1 bajando del 12,9% al 12,4%; consenso «Mantener» con recortes de objetivo de Citi y KBW esta semana.",
-    "Peor semana desde marzo de 2020 (más de -13%, 16–20 nov) y cinco sesiones seguidas de caídas: con el mercado en corrección y el VIX cerca de 40, el trading del 4T puede no repetir el 3T."
-   ],
-   "competencia": {
-    "posicion": "Número uno mundial en asesoramiento de fusiones; más dependiente del ciclo que Morgan Stanley y JPMorgan.",
-    "rivales": [
-     {
-      "nombre": "Morgan Stanley",
-      "ticker": "MS",
-      "comentario": "Más estable gracias a patrimonios."
-     },
-     {
-      "nombre": "JPMorgan",
-      "ticker": "JPM",
-      "comentario": "Más diversificado."
-     },
-     {
-      "nombre": "Evercore",
-      "ticker": "EVR",
-      "comentario": "Boutique de asesoramiento pura, más volátil."
-     }
-    ]
-   },
-   "catalizadores": [
-    {
-     "evento": "Decisión de la Fed (ocurrido): mantiene los tipos en 3,75–4,00% con dos votos a favor de subir",
-     "fecha": "2026-10-28 (ocurrido)",
-     "impacto": "incierto"
-    },
-    {
-     "evento": "Reunión de la Fed (ocurrido): sube 25 pb hasta 4,00–4,25% por unanimidad (12-0) y la mediana prevé dos subidas más en 2027 (hasta ~4,6%)",
-     "fecha": "2026-12-09 (ocurrido)",
-     "impacto": "negativo"
-    },
-    {
-     "evento": "Resultados del 4T 2026",
-     "fecha": "mediados de enero 2027",
-     "impacto": "incierto"
-    }
-   ],
-   "riesgos": [
-    "Normalización del trading tras un trimestre récord.",
-    "Tipos altos que frenen fusiones y salidas a bolsa.",
-    "Ruido sobre la sucesión del CEO."
-   ],
-   "valoracion": {
-    "precio": 790.69,
-    "moneda": "USD",
-    "fecha_precio": "2026-11-20",
-    "per": null,
-    "ev_ebit": null,
-    "fcf_yield_pct": null,
-    "crecimiento_ventas_pct": null,
-    "margen_operativo_pct": null,
-    "deuda_neta_ebitda": null,
-    "rango_interes": {
-     "bajo": 750,
-     "alto": 800
-    },
-    "comentario": "Cotiza a ~2,12 veces el valor contable (372,64 $ por acción) a 790,69 $ (FMP, 20-nov). Rango de interés = 2,0–2,15 veces (750–800 $): el precio está dentro. BPA del 3T anualizado ~68 $ (≈11,6x), pero inflado por el trading. Rango anual 775,36–1.153,99 $ (FMP). Consenso 1.050,55 $ (Mantener, octubre)."
-   },
-   "vs_divulgadores": "No procede de un divulgador: tesis elaborada a partir del estudio sectorial de bancos de inversión, brókers y neobancos que pidió Alejandro (octubre 2026). ",
-   "que_cambiaria_mi_opinion": "La subiría si la cartera de operaciones vuelve a crecer en el 4T o si el precio baja a 750–800 $. La bajaría si la renta variable cae más de un 30% sin compensación en banca de inversión.",
-   "relacion_cartera": "No tienes ningún financiero: diversificaría de verdad una cartera que depende sobre todo del gasto en IA (META, GOOGL, AMZN, MSFT, ASML, AVGO, MRVL). Es la más cíclica de los grandes bancos.",
-   "fuentes": [
-    {
-     "canal": "Estudio sectorial (Claude)",
-     "titulo": "Bancos de inversión y brókers · octubre 2026",
-     "url": "https://claude.ai/code/artifact/e1fe2e5e-072b-4c3a-9bb4-72e41100f39b",
-     "fecha": "2026-10-18",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "Goldman Sachs",
-     "titulo": "Third Quarter 2026 Earnings Results",
-     "url": "https://www.goldmansachs.com/pressroom/press-releases/2026/2026-10-13-q3-results",
-     "fecha": "2026-10-13",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "SEC",
-     "titulo": "3Q26 GS Earnings Results",
-     "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000529/a3q26gsearningsresults.htm",
-     "fecha": "2026-10-13",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "Defense World / MarketBeat",
-     "titulo": "Citigroup cuts Goldman Sachs target to $1,000",
-     "url": "https://www.defenseworld.net/2026/10/15/the-goldman-sachs-group-nysegs-price-target-cut-to-1000-00-by-analysts-at-citigroup.html",
-     "fecha": "2026-10-15",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "StockAnalysis",
-     "titulo": "Fed holds rates steady at 3.75% to 4.00% in a 10-2 vote",
-     "url": "https://stockanalysis.com/news/fed-holds-rates-steady-oct-2026/",
-     "fecha": "2026-10-28",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "CEO Economy (Bloomberg)",
-     "titulo": "US bank stocks have their worst week since April 2025 as Goldman and Morgan Stanley drop more than 13%",
-     "url": "https://ceoeconomy.com/article/bank-stocks-worst-week-since-april-2025",
-     "fecha": "2026-11-20",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "BigGo Finance",
-     "titulo": "Fed December Rate Hike Odds Jump to 97% as Waller Floats Half-Point Move",
-     "url": "https://finance.biggo.com/news/78ad00f8-6255-4ebc-9b35-179f5a35e276",
-     "fecha": "2026-11-20",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "Trefis",
-     "titulo": "Why Is Goldman Sachs Stock Falling?",
-     "url": "https://www.trefis.com/stock/gs/articles/627828/why-is-goldman-sachs-stock-falling/2026-11-23",
-     "fecha": "2026-11-23",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "StockAnalysis",
-     "titulo": "Fed raises rates by 0.25% to 4–4.25%, projects two more hikes in 2027",
-     "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/",
-     "fecha": "2026-12-09",
-     "postura_autor": "neutral"
-    }
-   ]
-  },
-  {
-   "sector": "finanzas",
-   "estado": "sin_cambios",
-   "fecha_creacion": "2026-10-18",
-   "fecha_actualizacion": "2026-11-23",
+   "fecha_actualizacion": "2026-12-20",
    "historial": [
     {
      "fecha": "2026-10-18",
@@ -2408,6 +2846,10 @@
     {
      "fecha": "2026-11-23",
      "cambio": "Resultados del 3T (27-oct) por encima de lo esperado: ingresos ajustados 1.371 M$ (+44%), beneficio 241 M$, 17,1 M de miembros, guía 2026 elevada (BPA 0,61 $) y guía 2027 de BPA 0,90 $. Precio 14,62 → 12,48 $ (FMP, 20-nov), mínimo anual, por la venta general y la subida de tipos casi segura. Ya dentro del rango de interés (11–12,5 $). Convicción 2 → 3 y veredicto Vigilar → Interesante."
+    },
+    {
+     "fecha": "2026-12-20",
+     "cambio": "Refresco: precio 12,48 → 13,13 $ (FMP, 18-dic), PER ~21,5x sobre 2026, ~5% por encima del rango de 11–12,5 $. Ventas de directivos por ~1,55 M$ notificadas el 15-dic (en parte para impuestos). Veredicto Interesante y convicción 3 sin cambios."
     }
    ],
    "id": "sofi",
@@ -2425,7 +2867,8 @@
    "contras": [
     "El beneficio no acompaña a los ingresos: BPA ajustado de 2026 mantenido en 0,60 $ y prioridad a reinvertir.",
     "Sensible a tipos: un analista calcula un impacto de más de 1.000 M$ antes de coberturas por la valoración de su balance; objetivo recortado a 15 $.",
-    "La plataforma tecnológica (Galileo/Technisys) cayó un 24% en ingresos en el 3T: la pata 'fintech B2B' de la tesis no está funcionando."
+    "La plataforma tecnológica (Galileo/Technisys) cayó un 24% en ingresos en el 3T: la pata 'fintech B2B' de la tesis no está funcionando.",
+    "Ventas de directivos: el 15-dic cuatro directivos (entre ellos el director de tecnología y el de riesgos) notificaron ventas por ~1,55 M$ (126.687 acciones), en parte para pagar impuestos de acciones consolidadas (Stocktwits). Importe pequeño, pero ninguna compra que lo compense."
    ],
    "competencia": {
     "posicion": "El neobanco con más productos de EE. UU., más orientado al crédito que Robinhood.",
@@ -2474,10 +2917,10 @@
     "Deterioro del crédito al consumo en EE. UU."
    ],
    "valoracion": {
-    "precio": 12.48,
+    "precio": 13.13,
     "moneda": "USD",
-    "fecha_precio": "2026-11-20",
-    "per": 20.5,
+    "fecha_precio": "2026-12-18",
+    "per": 21.5,
     "ev_ebit": null,
     "fcf_yield_pct": null,
     "crecimiento_ventas_pct": 44.0,
@@ -2487,7 +2930,7 @@
      "bajo": 11,
      "alto": 12.5
     },
-    "comentario": "PER sobre el BPA ajustado guiado para 2026 (0,61 $, antes 0,60 $); sobre la guía 2027 (0,90 $) serían ~13,9x. Capitalización ~16.200 M$ (FMP, 20-nov). Valor contable tangible por acción de 7,48 $ (3T): ~1,67x. Rango de interés sin cambios (11–12,5 $ = 18–21x el BPA 2026); el precio está ahora dentro. La guía 2027 (ingresos 6.400 M$, BPA 0,90 $) supone dos subidas de tipos y un 24% de impuestos, sin nuevas ampliaciones según la dirección. Discrepancia sin resolver: el comunicado dice que 'sigue esperando' 840 M$ de beneficio neto en 2026 y el CEO habló de 825 M$ 'antes'."
+    "comentario": "PER sobre el BPA ajustado guiado para 2026 (0,61 $, antes 0,60 $); sobre la guía 2027 (0,90 $) serían ~14,6x. Capitalización ~17.040 M$ (FMP, 18-dic). Valor contable tangible por acción de 7,48 $ (3T): ~1,76x. Rango de interés sin cambios (11–12,5 $ = 18–21x el BPA 2026); a 13,13 $ (FMP, 18-dic) el precio está ~5% por encima del techo. La guía 2027 (ingresos 6.400 M$, BPA 0,90 $) supone dos subidas de tipos y un 24% de impuestos, sin nuevas ampliaciones según la dirección. Discrepancia sin resolver: el comunicado dice que 'sigue esperando' 840 M$ de beneficio neto en 2026 y el CEO habló de 825 M$ 'antes'."
    },
    "vs_divulgadores": "No procede de un divulgador: tesis elaborada a partir del estudio sectorial de bancos de inversión, brókers y neobancos que pidió Alejandro (octubre 2026). ",
    "que_cambiaria_mi_opinion": "La subiría si el 27-oct eleva la previsión de beneficio y los depósitos siguen creciendo más de 4.000 M$ por trimestre. La bajaría si aumenta la morosidad o necesita ampliar capital.",
@@ -2554,6 +2997,13 @@
      "titulo": "Fed raises rates by 0.25% to 4–4.25%, projects two more hikes in 2027",
      "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/",
      "fecha": "2026-12-09",
+     "postura_autor": "neutral"
+    },
+    {
+     "canal": "Stocktwits",
+     "titulo": "SOFI Stock Dips Overnight: Insiders Disclose Proposed Share Sales Worth About $1.55M",
+     "url": "https://stocktwits.com/news-articles/markets/equity/sofi-stock-dips-overnight-insiders-disclose-proposed-share-sales-worth-about-1-55-m/cN56r6RRaRT",
+     "fecha": "2026-12-15",
      "postura_autor": "neutral"
     }
    ]
@@ -2816,313 +3266,6 @@
     {
      "fecha": "2026-12-14",
      "cambio": "Refresco semanal: precio 115,25 → 125,45 $ (FMP, 11-dic), de nuevo dentro del rango de 120–140 $; FCF yield ~10,6% y PER ~12,1x sobre el BPA 2027. Empresa conjunta con Diamondback y Helix para un campus de centros de datos en Midland (2-dic). La Fed sube 25 pb el 9-dic. Veredicto Interesante y convicción 3 sin cambios."
-    }
-   ]
-  },
-  {
-   "sector": "finanzas",
-   "estado": "sin_cambios",
-   "fecha_creacion": "2026-10-18",
-   "fecha_actualizacion": "2026-11-23",
-   "historial": [
-    {
-     "fecha": "2026-10-18",
-     "cambio": "Creada a partir del estudio sectorial de bancos de inversión y brókers."
-    },
-    {
-     "fecha": "2026-11-15",
-     "cambio": "Resultados del 3T (28-oct) muy por encima de lo esperado: ingresos 1.170 M$ (+12%), BPA ajustado 4,28 $ frente a 2,48 $, cartera de mandatos récord. Precio 254,59 → 296,35 $ (FMP, 13-nov); PER a 12 meses ~17x (TIKR). Convicción 2 → 3; veredicto Vigilar sin cambios porque el precio ya descuenta parte de la mejora. Rango de interés pendiente de recalcular cuando haya consenso 2027 actualizado."
-    },
-    {
-     "fecha": "2026-11-23",
-     "cambio": "Refresco: precio 296,35 → 271,82 $ (FMP, 20-nov) con la peor semana de los bancos de inversión desde abril de 2025; sin noticias propias. PER a 12 meses ~15,6x, aún por encima del rango de interés (225–245 $). Fed: subida casi segura el 9-dic. Veredicto Vigilar y convicción 3 sin cambios."
-    }
-   ],
-   "id": "evr",
-   "ticker": "EVR",
-   "empresa": "Evercore",
-   "veredicto": "Vigilar",
-   "conviccion": 3,
-   "resumen": "La boutique de asesoramiento más pura. El 3T fue excelente (sexto récord trimestral seguido, 1.170 M$ de ingresos, +12%, y BPA ajustado de 4,28 $ frente a 2,48 $ esperado), con la cartera de mandatos en máximos según el CEO. Con la caída de los bancos de inversión de la semana del 16 al 20-nov ha bajado a 271,8 $ (20-nov, FMP), ~15,6 veces el beneficio a 12 meses, todavía por encima del rango de interés. Convicción 3/5: el negocio va bien, pero una corrección prolongada retrasaría las operaciones que hoy están en cartera.",
-   "negocio": "Asesoramiento en fusiones y reestructuraciones (776 M$ en el 2T), aseguramiento de emisiones y research/trading institucional; pequeña gestión de patrimonios.",
-   "pros": [
-    "Ingresos del 2T +19% (990 M$) con aseguramiento +201%.",
-    "Valoración baja respecto al ciclo: ~13,8x BPA 2026e y ~11,4x 2027e; 823 M$ devueltos al accionista en el año.",
-    "3T 2026 muy por encima de lo esperado: ingresos de 1.170 M$ (+12%, unos 243 M$ más que el consenso), asesoramiento 1.010 M$ (+14%) y BPA ajustado 4,28 $ frente a 2,48 $ (TIKR, 28-oct).",
-    "Cartera de mandatos en récord y reponiéndose a buen ritmo, según John Weinberg; margen operativo ajustado del 22,7% en lo que va de año (+336 pb)."
-   ],
-   "contras": [
-    "Estimaciones en caída: BPA del 3T de 3,70 a 2,84 $ en una semana; Zacks la califica de «Venta fuerte».",
-    "La retribución al personal se lleva el 64% de los ingresos y el BPA del 2T (2,91 $) quedó por debajo de lo esperado.",
-    "La actividad de fondos de capital riesgo y del mercado medio sigue por debajo de su media histórica, según la propia dirección: la recuperación aún es parcial."
-   ],
-   "competencia": {
-    "posicion": "Líder entre las boutiques independientes, compitiendo con los grandes bancos por mandatos de asesoramiento.",
-    "rivales": [
-     {
-      "nombre": "Goldman Sachs",
-      "ticker": "GS",
-      "comentario": "Líder mundial en asesoramiento."
-     },
-     {
-      "nombre": "Lazard",
-      "ticker": "LAZ",
-      "comentario": "Boutique comparable."
-     },
-     {
-      "nombre": "PJT Partners",
-      "ticker": "PJT",
-      "comentario": "Especialista en reestructuraciones."
-     }
-    ]
-   },
-   "catalizadores": [
-    {
-     "evento": "Decisión de la Fed (ocurrido): mantiene los tipos en 3,75–4,00% con dos votos a favor de subir",
-     "fecha": "2026-10-28 (ocurrido)",
-     "impacto": "incierto"
-    },
-    {
-     "evento": "Reunión de la Fed (ocurrido): sube 25 pb hasta 4,00–4,25% por unanimidad (12-0) y la mediana prevé dos subidas más en 2027 (hasta ~4,6%)",
-     "fecha": "2026-12-09 (ocurrido)",
-     "impacto": "negativo"
-    },
-    {
-     "evento": "Resultados del 3T 2026 (ocurrido): ingresos récord de 1.170 M$ (+12%) y BPA ajustado de 4,28 $ frente a 2,48 $ esperado; la acción subió ~12%",
-     "fecha": "2026-10-28 (ocurrido)",
-     "impacto": "positivo"
-    },
-    {
-     "evento": "Resultados del 4T 2026",
-     "fecha": "principios de febrero 2027",
-     "impacto": "incierto"
-    }
-   ],
-   "riesgos": [
-    "Tipos altos durante más tiempo frenan las operaciones.",
-    "Que el recorte de estimaciones continúe y abarate solo en apariencia la acción."
-   ],
-   "valoracion": {
-    "precio": 271.82,
-    "moneda": "USD",
-    "fecha_precio": "2026-11-20",
-    "per": 15.6,
-    "ev_ebit": null,
-    "fcf_yield_pct": null,
-    "crecimiento_ventas_pct": null,
-    "margen_operativo_pct": null,
-    "deuda_neta_ebitda": null,
-    "rango_interes": {
-     "bajo": 225,
-     "alto": 245
-    },
-    "comentario": "PER a 12 meses vista de ~15,6x, reescalando por precio el ~17x que daba TIKR a 296,35 $ tras los resultados (frente a 16x de media en cinco años). Precio 271,82 $ (FMP, 20-nov), ~11% por encima del mínimo anual de 245,47 $. El rango de interés de 225–245 $ (10–11x el BPA 2027 de 22,27 $ de Zacks) sigue sin recalcular: no tengo un consenso 2027 publicado tras la sorpresa del 3T. Recompras de 2026 a un precio medio de 318,41 $ (TIKR)."
-   },
-   "vs_divulgadores": "No procede de un divulgador: tesis elaborada a partir del estudio sectorial de bancos de inversión, brókers y neobancos que pidió Alejandro (octubre 2026). ",
-   "que_cambiaria_mi_opinion": "Pasaría a Interesante si la acción vuelve a ~15x beneficio a 12 meses (por debajo de su media) con la cartera de mandatos en récord, o si el consenso de BPA 2027 sube lo bastante para que el precio actual sea ≤13x. La bajaría si el 4T muestra caída de ingresos de asesoramiento o si la Fed sube tipos en diciembre y frena las fusiones.",
-   "relacion_cartera": "No tienes ningún financiero: diversificaría de verdad una cartera que depende sobre todo del gasto en IA (META, GOOGL, AMZN, MSFT, ASML, AVGO, MRVL). Es la apuesta más directa a una recuperación de las fusiones.",
-   "fuentes": [
-    {
-     "canal": "Estudio sectorial (Claude)",
-     "titulo": "Bancos de inversión y brókers · octubre 2026",
-     "url": "https://claude.ai/code/artifact/e1fe2e5e-072b-4c3a-9bb4-72e41100f39b",
-     "fecha": "2026-10-18",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "Evercore",
-     "titulo": "Second Quarter 2026 Results",
-     "url": "https://investors.evercore.com/news-releases/news-release-details/evercore-reports-second-quarter-2026-results-quarterly-dividend",
-     "fecha": "2026-07-29",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "Zacks (TradingView)",
-     "titulo": "Bear of the Day: Evercore",
-     "url": "https://www.tradingview.com/news/zacks:c94417230094b:0-bear-of-the-day-evercore-evr/",
-     "fecha": "2026-10",
-     "postura_autor": "bajista"
-    },
-    {
-     "canal": "TipRanks",
-     "titulo": "Evercore forecast",
-     "url": "https://www.tipranks.com/stocks/evr/forecast",
-     "fecha": "2026-10-10",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "TIKR",
-     "titulo": "Evercore Soars 12% on Blowout Q3 Beat as Founder Says Firm Has “Never Been Stronger”",
-     "url": "https://www.tikr.com/blog/evercore-soars-12-on-blowout-q3-beat-as-founder-says-firm-has-never-been-stronger",
-     "fecha": "2026-10-28",
-     "postura_autor": "alcista"
-    },
-    {
-     "canal": "SEC (8-K)",
-     "titulo": "Evercore 3Q26 earnings release",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001360901/000162828026067716/earningsrelease3q26.htm",
-     "fecha": "2026-10-28",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "CEO Economy (Bloomberg)",
-     "titulo": "US bank stocks have their worst week since April 2025 as Goldman and Morgan Stanley drop more than 13%",
-     "url": "https://ceoeconomy.com/article/bank-stocks-worst-week-since-april-2025",
-     "fecha": "2026-11-20",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "StockAnalysis",
-     "titulo": "Fed raises rates by 0.25% to 4–4.25%, projects two more hikes in 2027",
-     "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/",
-     "fecha": "2026-12-09",
-     "postura_autor": "neutral"
-    }
-   ]
-  },
-  {
-   "sector": "finanzas",
-   "estado": "sin_cambios",
-   "fecha_creacion": "2026-10-18",
-   "fecha_actualizacion": "2026-11-23",
-   "historial": [
-    {
-     "fecha": "2026-10-18",
-     "cambio": "Creada a partir del estudio sectorial de bancos de inversión y brókers."
-    },
-    {
-     "fecha": "2026-10-25",
-     "cambio": "Refresco semanal: precio 93,16 → 90,58 $ (cierre 23-oct, FMP); PER sobre el BPA del 3T anualizado ~13,4x. Sin noticias propias. A un 3% del techo del rango de interés (84–88 $). Veredicto y convicción sin cambios."
-    },
-    {
-     "fecha": "2026-11-23",
-     "cambio": "Refresco: precio 90,58 → 90,16 $ (FMP, 20-nov). Octubre: 66.500 M$ de dinero nuevo (+50%) y efectivo barrido −7.000 M$ hasta 485.800 M$. A un 2–3% del rango de interés (84–88 $), PER ~13,3x. Fed: subida casi segura el 9-dic. Veredicto Vigilar y convicción 3 sin cambios."
-    }
-   ],
-   "id": "schw",
-   "ticker": "SCHW",
-   "empresa": "Charles Schwab",
-   "veredicto": "Vigilar",
-   "conviccion": 3,
-   "resumen": "El mayor bróker de EE. UU. por activos: ingresos récord de 7.170 M$ (+17%) y BPA ajustado de 1,69 $ (+29%) en el 3T, y un octubre con 66.500 M$ de dinero nuevo (+50% interanual, récord para ese mes). El punto débil sigue siendo el efectivo de clientes: el saldo barrido bajó otros 7.000 M$ en octubre, hasta 485.800 M$. A 90,2 $ (20-nov, FMP) cotiza a ~13,3 veces el beneficio anualizado, a un 2–3% del rango de interés; ha resistido la venta de la semana mejor que los bancos de inversión. Convicción 3/5.",
-   "negocio": "Bróker y banco para inversores particulares y asesores independientes; algo más de la mitad del beneficio procede de intereses sobre el efectivo de clientes.",
-   "pros": [
-    "Captación neta de 190.400 M$ en el trimestre y apalancamiento operativo de unos 800 pb en 2026.",
-    "Recompras de casi 4.000 M$ en lo que va de año y previsión de ampliar el margen de intereses 25–30 pb en el 4T.",
-    "Captación récord para un mes de octubre: 66.500 M$ de dinero nuevo (+50%), 409.000 cuentas nuevas y activos de clientes de 13,27 billones $ (+12%) (informe mensual del 13-nov)."
-   ],
-   "contras": [
-    "Los clientes mueven su efectivo a productos que les pagan más (el riesgo contrario al modelo de cuenta remunerada).",
-    "Previsión de ingresos de 2026 rebajada a la parte baja del rango.",
-    "El efectivo barrido sigue bajando (−7.000 M$ en octubre, a 485.800 M$; 8,9% de los activos de clientes) y los préstamos con margen están en récord (196.700 M$): más riesgo si la corrección se agrava."
-   ],
-   "competencia": {
-    "posicion": "Líder en EE. UU. tras absorber TD Ameritrade; compite en precio con Interactive Brokers y Robinhood.",
-    "rivales": [
-     {
-      "nombre": "Interactive Brokers",
-      "ticker": "IBKR",
-      "comentario": "Más eficiente e internacional."
-     },
-     {
-      "nombre": "Morgan Stanley",
-      "ticker": "MS",
-      "comentario": "Más centrado en asesoramiento."
-     },
-     {
-      "nombre": "Robinhood",
-      "ticker": "HOOD",
-      "comentario": "Capta al cliente joven."
-     }
-    ]
-   },
-   "catalizadores": [
-    {
-     "evento": "Decisión de la Fed (ocurrido): mantiene los tipos en 3,75–4,00% con dos votos a favor de subir",
-     "fecha": "2026-10-28 (ocurrido)",
-     "impacto": "incierto"
-    },
-    {
-     "evento": "Reunión de la Fed (ocurrido): sube 25 pb hasta 4,00–4,25% por unanimidad (12-0) y la mediana prevé dos subidas más en 2027 (hasta ~4,6%)",
-     "fecha": "2026-12-09 (ocurrido)",
-     "impacto": "negativo"
-    },
-    {
-     "evento": "Informe mensual de actividad de noviembre",
-     "fecha": "mediados de diciembre 2026",
-     "impacto": "incierto"
-    },
-    {
-     "evento": "Resultados del 4T 2026",
-     "fecha": "mediados de enero 2027",
-     "impacto": "incierto"
-    }
-   ],
-   "riesgos": [
-    "Bajadas de tipos o más salida de efectivo hacia fondos monetarios.",
-    "Pérdida de cuota frente a plataformas que remuneran mejor el efectivo."
-   ],
-   "valoracion": {
-    "precio": 90.16,
-    "moneda": "USD",
-    "fecha_precio": "2026-11-20",
-    "per": 13.3,
-    "ev_ebit": null,
-    "fcf_yield_pct": null,
-    "crecimiento_ventas_pct": null,
-    "margen_operativo_pct": null,
-    "deuda_neta_ebitda": null,
-    "rango_interes": {
-     "bajo": 84,
-     "alto": 88
-    },
-    "comentario": "PER sobre el BPA ajustado del 3T anualizado (1,69 × 4 = 6,76 $). Rango de interés = 12,5–13 veces ese beneficio (84–88 $). Precio 90,16 $ (FMP, 20-nov). Mínimo anual 83,96 $. Una subida de tipos en diciembre favorece su margen financiero pero acelera la salida de efectivo hacia productos mejor remunerados. No he encontrado un consenso reciente y fiable."
-   },
-   "vs_divulgadores": "No procede de un divulgador: tesis elaborada a partir del estudio sectorial de bancos de inversión, brókers y neobancos que pidió Alejandro (octubre 2026). ",
-   "que_cambiaria_mi_opinion": "La subiría si el efectivo de clientes se estabiliza y el margen de intereses sube como promete. La bajaría si los ingresos de 2026 quedan por debajo del rango.",
-   "relacion_cartera": "No tienes ningún financiero: diversificaría de verdad una cartera que depende sobre todo del gasto en IA (META, GOOGL, AMZN, MSFT, ASML, AVGO, MRVL). Es la opción más barata entre los brókers, a cambio de menos crecimiento.",
-   "fuentes": [
-    {
-     "canal": "Estudio sectorial (Claude)",
-     "titulo": "Bancos de inversión y brókers · octubre 2026",
-     "url": "https://claude.ai/code/artifact/e1fe2e5e-072b-4c3a-9bb4-72e41100f39b",
-     "fecha": "2026-10-18",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "Investing.com",
-     "titulo": "Schwab Q3 2026 earnings call transcript",
-     "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-charles-schwab-posts-record-q3-2026-results-but-shares-fall-93CH-4952035",
-     "fecha": "2026-10-15",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "GuruFocus",
-     "titulo": "Schwab shares dip after Q3",
-     "url": "https://www.gurufocus.com/news/9125404/charles-schwab-schw-shares-dip-after-q3-earnings-beat-but-revenue-miss",
-     "fecha": "2026-10-15",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "Business Wire (Morningstar)",
-     "titulo": "Schwab Reports Monthly Activity Highlights",
-     "url": "https://www.morningstar.com/news/business-wire/20261113478235/schwab-reports-monthly-activity-highlights",
-     "fecha": "2026-11-13",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "BigGo Finance",
-     "titulo": "Fed December Rate Hike Odds Jump to 97% as Waller Floats Half-Point Move",
-     "url": "https://finance.biggo.com/news/78ad00f8-6255-4ebc-9b35-179f5a35e276",
-     "fecha": "2026-11-20",
-     "postura_autor": "neutral"
-    },
-    {
-     "canal": "StockAnalysis",
-     "titulo": "Fed raises rates by 0.25% to 4–4.25%, projects two more hikes in 2027",
-     "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/",
-     "fecha": "2026-12-09",
-     "postura_autor": "neutral"
     }
    ]
   }
